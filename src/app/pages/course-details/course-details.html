@@ -1,0 +1,148 @@
+@if (course) {
+<div>
+    <div class="rts-bread-crumbarea-1 rts-section-gap" style="background:#1B3B8F;position:relative;overflow:hidden">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="breadcrumb-main-wrapper">
+                        <h1 class="title">{{course.name[lang] || course.name.en}}</h1>
+                        <div class="pagination-wrapper">
+                            <a routerLink="/">{{ 'nav.home' | translate }}</a>
+                            <i class="fa-regular fa-chevron-right"></i>
+                            <a routerLink="/courses">{{ 'nav.courses' | translate }}</a>
+                            <i class="fa-regular fa-chevron-right"></i>
+                            <a class="active">{{course.name[lang] || course.name.en}}</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-flex justify-content-end">
+                    <img src="Logo.png" alt="Wales College" style="height:140px;width:auto">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="rts-section-gap">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-8">
+
+                    <div style="display:flex;align-items:center;gap:10px;margin-bottom:24px">
+                        <img [src]="course.image" [alt]="course.name[lang] || course.name.en" style="width:100px;height:66px;object-fit:contain;border-radius:6px;background:#f5f5f0;padding:8px">
+                        <span class="single-tag" [ngClass]="cefrClass(course.cefr)" style="padding:6px 14px;border-radius:6px;font-weight:600;font-size:14px">{{course.cefr}}</span>
+                        @if (course.badge === 'citizenship-ready') {
+                            <span style="padding:6px 14px;border-radius:6px;font-weight:600;font-size:14px;background:#E8EDF9;color:#1B3B8F">{{ 'courses.badgeCitizenshipReady' | translate }}</span>
+                        }
+                        @if (course.badge === 'immigration-ready') {
+                            <span style="padding:6px 14px;border-radius:6px;font-weight:600;font-size:14px;background:#E8EDF9;color:#1B3B8F">{{ 'courses.badgeImmigrationReady' | translate }}</span>
+                        }
+                        @if (course.badge === 'official-centre') {
+                            <span style="padding:6px 14px;border-radius:6px;font-weight:600;font-size:14px;background:#E8EDF9;color:#1B3B8F">{{ 'courses.badgeOfficialCentre' | translate }}</span>
+                        }
+                    </div>
+
+                    <p style="color:#555;font-size:18px;line-height:1.7;margin-bottom:30px;font-style:italic">{{course.tagline[lang] || course.tagline.en}}</p>
+
+                    <h4 style="margin-bottom:16px;font-size:22px">{{ 'detail.aboutCourse' | translate }}</h4>
+                    <p style="color:#666;font-size:16px;line-height:1.8;margin-bottom:16px">{{course.about[lang] || course.about.en || course.about}}</p>
+                    @for (p of course.description[lang] || course.description.en || course.description; track $index) {
+                        <p style="color:#666;font-size:16px;line-height:1.8;margin-bottom:16px">{{p}}</p>
+                    }
+
+                    <div style="margin-top:40px;margin-bottom:40px;padding:30px;background:#F5F7FC;border-radius:12px">
+                        <h4 style="margin-bottom:20px;font-size:22px">{{ 'detail.whatYouLearn' | translate }}</h4>
+                        <div class="row">
+                            @for (item of course.whatYouWillLearn[lang] || course.whatYouWillLearn.en || course.whatYouWillLearn; track $index) {
+                                <div class="col-md-6" style="margin-bottom:14px">
+                                    <div style="display:flex;align-items:flex-start;gap:10px">
+                                        <i class="fa-solid fa-circle-check" style="color:#1B3B8F;font-size:18px;margin-top:3px;flex-shrink:0"></i>
+                                        <span style="font-size:15px;color:#1F1F25;line-height:1.6">{{item}}</span>
+                                    </div>
+                                </div>
+                            }
+                        </div>
+                    </div>
+
+                    <h4 style="margin-bottom:20px;font-size:22px">{{ 'detail.curriculum' | translate }}</h4>
+                    <div style="margin-bottom:40px">
+                        @for (section of course.curriculum; track $index) {
+                            <div style="border:1px solid #eee;border-radius:8px;margin-bottom:12px;overflow:hidden">
+                                <div (click)="toggleAccordion($index)" style="display:flex;justify-content:space-between;align-items:center;padding:18px 24px;cursor:pointer;background:#fff" [style.background]="openAccordion === $index ? '#F5F7FC' : '#fff'">
+                                    <span style="font-size:16px;font-weight:600;color:#1F1F25">{{section.title[lang] || section.title.en || section.title}}</span>
+                                    <span style="font-size:14px;color:#666;white-space:nowrap;margin-left:16px">{{section.sessions}} {{ 'detail.sessions' | translate }} · {{section.duration}}</span>
+                                </div>
+                                @if (openAccordion === $index) {
+                                    <div style="padding:0 24px 18px;background:#F5F7FC">
+                                        @for (lesson of section.lessons; track $index) {
+                                            <div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid #e8e8e8">
+                                                <div style="display:flex;align-items:center;gap:10px">
+                                                    <i class="fa-light fa-book-open" style="color:#1B3B8F;font-size:16px"></i>
+                                                    <span style="font-size:15px;color:#1F1F25">{{lesson.title[lang] || lesson.title.en || lesson.title}}</span>
+                                                </div>
+                                            </div>
+                                        }
+                                    </div>
+                                }
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <div class="col-lg-4">
+                    <div style="background:#fff;border:1px solid #eee;border-radius:12px;padding:30px;position:sticky;top:120px">
+                        <div style="text-align:center;margin-bottom:24px">
+                            <span style="font-size:40px;font-weight:700;color:#1B3B8F">${{course.price}}</span>
+                            <span style="font-size:16px;color:#666"> CAD</span>
+                        </div>
+
+                        <a routerLink="/contact" class="rts-btn btn-primary" style="max-width:100%;width:100%;text-align:center;margin-bottom:24px;font-size:16px;padding:14px">{{ 'detail.contactEnrol' | translate }}</a>
+
+                        <ul style="list-style:none;padding:0;margin:0">
+                            <li style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #f0f0f0;font-size:15px">
+                                <span style="color:#666"><i class="fa-light fa-clock" style="margin-right:8px;color:#1B3B8F"></i>{{ 'detail.duration' | translate }}</span>
+                                <span style="font-weight:600">{{course.hours}} {{ 'detail.hours' | translate }}</span>
+                            </li>
+                            <li style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #f0f0f0;font-size:15px">
+                                <span style="color:#666"><i class="fa-light fa-user-group" style="margin-right:8px;color:#1B3B8F"></i>{{ 'detail.classSize' | translate }}</span>
+                                <span style="font-weight:600">{{ 'detail.max' | translate }} {{course.maxStudents}}</span>
+                            </li>
+                            <li style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #f0f0f0;font-size:15px">
+                                <span style="color:#666"><i class="fa-light fa-layer-group" style="margin-right:8px;color:#1B3B8F"></i>{{ 'detail.level' | translate }}</span>
+                                <span style="font-weight:600">{{course.cefr}}</span>
+                            </li>
+                            <li style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #f0f0f0;font-size:15px">
+                                <span style="color:#666"><i class="fa-light fa-language" style="margin-right:8px;color:#1B3B8F"></i>{{ 'detail.subject' | translate }}</span>
+                                <span style="font-weight:600">{{ 'detail.subjectVal' | translate }}</span>
+                            </li>
+                            <li style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #f0f0f0;font-size:15px">
+                                <span style="color:#666"><i class="fa-light fa-certificate" style="margin-right:8px;color:#1B3B8F"></i>{{ 'detail.certificate' | translate }}</span>
+                                <span style="font-weight:600">{{ 'detail.yes' | translate }}</span>
+                            </li>
+                            <li style="display:flex;justify-content:space-between;padding:14px 0;font-size:15px">
+                                <span style="color:#666"><i class="fa-light fa-calendar" style="margin-right:8px;color:#1B3B8F"></i>{{ 'detail.updated' | translate }}</span>
+                                <span style="font-weight:600">2026</span>
+                            </li>
+                        </ul>
+
+                        <div style="margin-top:24px;padding:20px;background:#F5F7FC;border-radius:8px">
+                            <h6 style="margin-bottom:14px;font-size:16px">{{ 'detail.paceOptions' | translate }}</h6>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e8e8e8;font-size:15px">
+                                <span style="font-weight:600">{{ 'detail.regular' | translate }}</span>
+                                <span style="color:#666">{{course.paces.regular.weeks}}{{ 'detail.weeks' | translate }} · {{course.paces.regular.sessionsPerWeek}}×/{{ 'detail.week' | translate }}</span>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid #e8e8e8;font-size:15px">
+                                <span style="font-weight:600">{{ 'detail.accelerated' | translate }}</span>
+                                <span style="color:#666">{{course.paces.accelerated.weeks}}{{ 'detail.weeks' | translate }} · {{course.paces.accelerated.sessionsPerWeek}}×/{{ 'detail.week' | translate }}</span>
+                            </div>
+                            <div style="display:flex;justify-content:space-between;padding:10px 0;font-size:15px">
+                                <span style="font-weight:600">{{ 'detail.intensive' | translate }}</span>
+                                <span style="color:#666">{{course.paces.intensive.weeks}}{{ 'detail.weeks' | translate }} · {{course.paces.intensive.sessionsPerWeek}}×/{{ 'detail.week' | translate }}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+}

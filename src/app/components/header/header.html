@@ -1,0 +1,143 @@
+<header class="header-one header--sticky" [class.sticky]="isSticky">
+  <div class="header-top-one-wrapper">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="header-top-one">
+            <div class="left-information">
+              <a href="mailto:tef@walescollege.ca" class="email"><i class="fa-light fa-envelope"></i>tef@walescollege.ca</a>
+              <a href="tel:+14372976600" class="email"><i class="fa-light fa-phone"></i>437-297-6600</a>
+              <a href="https://maps.google.com/?q=56+Redlea+Ave,+Scarborough,+Ontario,+Canada+M1V+4S3" target="_blank" rel="noopener" class="email hide-below-850"><i class="fa-light fa-location-dot"></i>56 Redlea Ave, Scarborough, ON</a>
+              <a href="https://maps.google.com/?q=56+Redlea+Ave,+Scarborough,+Ontario,+Canada+M1V+4S3" target="_blank" rel="noopener" class="email hide-below-920"><i class="fa-light fa-clock"></i>{{ 'header.hours' | translate }}</a>
+            </div>
+            <div class="right-information">
+              <ul class="rts-dropdown-menu switcher-language">
+                <li class="has-child-menu">
+                  <a href="#" (click)="$event.preventDefault()">
+                    <span class="menu-item">{{ currentLang.label }}</span>
+                    <i class="fa-regular fa-chevron-down"></i>
+                  </a>
+                  <ul class="sub-menu">
+                    @for (lang of languages; track lang.code) {
+                      @if (lang.code !== currentLang.code) {
+                        <li>
+                          <a href="#" (click)="$event.preventDefault(); switchLang(lang.code)">
+                            <span class="menu-item">{{ lang.label }}</span>
+                          </a>
+                        </li>
+                      }
+                    }
+                  </ul>
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="header-one-wrapper">
+          <div class="left-side-header">
+            <a routerLink="/" class="logo-area" style="display:flex;align-items:center;gap:12px;text-decoration:none">
+              <img src="Logo.png" alt="Wales College" style="height:54px;width:auto">
+              <div style="display:flex;flex-direction:column;line-height:1.2">
+                <span style="font-size:18px;font-weight:700;color:#1B3B8F;letter-spacing:0.3px">Wales College</span>
+                <span style="font-size:11px;font-weight:400;color:#666;letter-spacing:1.2px;text-transform:uppercase">French Language School</span>
+              </div>
+            </a>
+          </div>
+
+          <div class="main-nav-one">
+            <nav>
+              <ul>
+                <li><a class="nav-link" routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact:true}">{{ 'nav.home' | translate }}</a></li>
+                <li><a class="nav-link" routerLink="/about" routerLinkActive="active">{{ 'nav.about' | translate }}</a></li>
+                <li><a class="nav-link" routerLink="/courses" routerLinkActive="active">{{ 'nav.courses' | translate }}</a></li>
+                <li><a class="nav-link" routerLink="/contact" routerLinkActive="active">{{ 'nav.contact' | translate }}</a></li>
+              </ul>
+            </nav>
+          </div>
+
+          <div class="header-right-area-one">
+            <a routerLink="/contact" class="rts-btn btn-primary d-none d-lg-inline-flex" style="padding: 10px 20px; font-size: 14px;">{{ 'nav.contact' | translate }}</a>
+            <div class="menu-btn" id="menu-btn" (click)="toggleMenu(); $event.stopPropagation()">
+              <svg width="20" height="16" viewBox="0 0 20 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect y="14" width="20" height="2" fill="#1F1F25"></rect>
+                <rect y="7" width="20" height="2" fill="#1F1F25"></rect>
+                <rect width="20" height="2" fill="#1F1F25"></rect>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div id="side-bar" class="side-bar header-two" [class.show]="menuOpen">
+  <button class="close-icon-menu" (click)="closeMenu()"><i class="far fa-times"></i></button>
+  <div class="inner-main-wrapper-desk">
+    <div class="thumbnail">
+      <img src="Logo.png" alt="Wales College" style="width:100%;height:auto;object-fit:contain;padding:20px;background:#1B3B8F">
+    </div>
+    <div style="text-align:center;padding:16px 0 8px">
+      <h5 style="margin-bottom:4px;font-size:18px;color:#1F1F25">Wales College</h5>
+      <span style="font-size:13px;color:#666;letter-spacing:1px;text-transform:uppercase">French Language School</span>
+    </div>
+    <div class="inner-content">
+      <h4 class="title">{{ 'sidebar.title' | translate }}</h4>
+      <p class="disc">{{ 'sidebar.desc' | translate }}</p>
+      <div class="footer">
+        <a routerLink="/contact" class="rts-btn btn-primary" (click)="closeMenu()">{{ 'sidebar.cta' | translate }}</a>
+      </div>
+    </div>
+  </div>
+  <div class="mobile-menu-main">
+    <div style="display:flex;align-items:center;gap:12px;padding-bottom:20px;margin-bottom:10px;border-bottom:1px solid #eee">
+      <img src="Logo.png" alt="Wales College" style="width:50px;height:50px;object-fit:contain">
+      <div>
+        <div style="font-size:16px;font-weight:700;color:#1F1F25;line-height:1.2">Wales College</div>
+        <div style="font-size:11px;color:#666;letter-spacing:1px;text-transform:uppercase">French Language School</div>
+      </div>
+    </div>
+    <nav class="nav-main mainmenu-nav mt--30">
+      <ul class="mainmenu">
+        <li><a routerLink="/" (click)="closeMenu()">{{ 'nav.home' | translate }}</a></li>
+        <li><a routerLink="/about" (click)="closeMenu()">{{ 'nav.about' | translate }}</a></li>
+        <li><a routerLink="/courses" (click)="closeMenu()">{{ 'nav.courses' | translate }}</a></li>
+        <li><a routerLink="/contact" (click)="closeMenu()">{{ 'nav.contact' | translate }}</a></li>
+      </ul>
+    </nav>
+    <div style="margin-top:20px;padding-top:20px;border-top:1px solid #eee">
+      <a href="tel:+14372976600" style="display:flex;align-items:center;gap:12px;padding:10px 0;color:#1F1F25;text-decoration:none">
+        <i class="fa-light fa-phone" style="color:#1B3B8F;font-size:18px;width:24px;text-align:center"></i>
+        <span style="font-size:15px">437-297-6600</span>
+      </a>
+      <a href="mailto:tef@walescollege.ca" style="display:flex;align-items:center;gap:12px;padding:10px 0;color:#1F1F25;text-decoration:none">
+        <i class="fa-light fa-envelope" style="color:#1B3B8F;font-size:18px;width:24px;text-align:center"></i>
+        <span style="font-size:15px">tef&#64;walescollege.ca</span>
+      </a>
+      <a href="https://maps.google.com/?q=56+Redlea+Ave,+Scarborough,+ON+M1V+4S3" target="_blank" style="display:flex;align-items:center;gap:12px;padding:10px 0;color:#1F1F25;text-decoration:none">
+        <i class="fa-light fa-location-dot" style="color:#1B3B8F;font-size:18px;width:24px;text-align:center"></i>
+        <span style="font-size:15px">56 Redlea Ave, Scarborough</span>
+      </a>
+    </div>
+    <div style="margin-top:16px;padding-top:16px;border-top:1px solid #eee;display:flex;flex-wrap:wrap;gap:8px">
+      @for (lang of languages; track lang.code) {
+        <a (click)="switchLang(lang.code); closeMenu()"
+           class="rts-btn"
+           [class.btn-primary]="lang.code === currentLang.code"
+           [class.btn-border]="lang.code !== currentLang.code"
+           style="cursor:pointer;text-align:center;padding:8px 14px;font-size:14px">
+          {{ lang.label }}
+        </a>
+      }
+    </div>
+  </div>
+</div>
+
+<div id="anywhere-home" [class.bgshow]="menuOpen" (click)="closeMenu()"></div>

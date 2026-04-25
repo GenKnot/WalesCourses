@@ -1,0 +1,2932 @@
+{
+  "courses": [
+    {
+      "id": 1,
+      "slug": "absolute-beginner",
+      "cefr": "Pre-A1",
+      "levelRange": "0 → A1",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "Absolute Beginner",
+        "fr": "Débutant Absolu",
+        "zh-CN": "零基础启蒙班",
+        "zh-TW": "零基礎啟蒙班",
+        "es": "Principiante Absoluto",
+        "ja": "完全初心者クラス",
+        "ko": "완전 초급반"
+      },
+      "tagline": {
+        "en": "Start from zero. Alphabet, pronunciation, and first conversations.",
+        "fr": "Partez de zéro. Alphabet, prononciation et premières conversations.",
+        "zh-CN": "从零开始，学习法语字母、发音和基础对话。",
+        "zh-TW": "從零開始，學習法語字母、發音和基礎對話。",
+        "es": "Empieza desde cero. Alfabeto, pronunciación y primeras conversaciones.",
+        "ja": "ゼロから始める。アルファベット、発音、基礎会話。",
+        "ko": "처음부터 시작합니다. 알파벳, 발음, 기초 대화."
+      },
+      "price": 649,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": null,
+      "nextCourse": "a1-foundation",
+      "badge": null,
+      "about": {
+        "en": "Start your French journey from absolute zero. No prior knowledge needed — just curiosity and commitment. You will master French phonetics, learn foundational vocabulary, and hold your first simple conversations.",
+        "zh-CN": "从零开始你的法语之旅。无需任何基础——只需好奇心和决心。你将掌握法语语音，学习基础词汇，并进行第一次简单对话。",
+        "zh-TW": "從零開始你的法語之旅。無需任何基礎——只需好奇心和決心。你將掌握法語語音，學習基礎詞彙，並進行第一次簡單對話。",
+        "fr": "Commencez votre parcours en français à partir de zéro. Aucune connaissance préalable n'est requise — juste de la curiosité et de la détermination. Vous maîtriserez la phonétique française, apprendrez le vocabulaire de base et tiendrez vos premières conversations simples.",
+        "es": "Comienza tu camino en francés desde cero absoluto. No se necesita conocimiento previo — solo curiosidad y compromiso. Dominarás la fonética francesa, aprenderás vocabulario básico y mantendrás tus primeras conversaciones simples.",
+        "ja": "フランス語の旅をゼロから始めましょう。予備知識は不要です。好奇心と決意だけで十分です。フランス語の音声を習得し、基礎語彙を学び、初めての簡単な会話を行います。",
+        "ko": "프랑스어 여정을 완전한 제로에서 시작하세요. 사전 지식이 필요 없습니다 — 호기심과 의지만 있으면 됩니다. 프랑스어 음성학을 익히고, 기초 어휘를 배우고, 첫 번째 간단한 대화를 나눕니다."
+      },
+      "description": {
+        "en": [
+          "This course is designed for students who have never studied French before. We begin at the very beginning: the French alphabet, unique sounds, and the pronunciation rules that make French distinct from any other language.",
+          "By the end of this course, you will be able to introduce yourself, count, tell the time, and navigate basic daily interactions with confidence."
+        ],
+        "zh-CN": [
+          "本课程专为从未学过法语的学生设计。我们从最基础开始：法语字母、独特发音和区别于其他语言的发音规则。",
+          "课程结束时，你将能够自我介绍、数数、报时间，并自信地应对基本日常交流。"
+        ],
+        "zh-TW": [
+          "本課程專為從未學過法語的學生設計。我們從最基礎開始：法語字母、獨特發音和區別於其他語言的發音規則。",
+          "課程結束時，你將能夠自我介紹、數數、報時間，並自信地應對基本日常交流。"
+        ],
+        "fr": [
+          "Ce cours est conçu pour les étudiants qui n'ont jamais étudié le français. Nous commençons par le tout début : l'alphabet français, les sons uniques et les règles de prononciation qui distinguent le français des autres langues.",
+          "À la fin de ce cours, vous serez capable de vous présenter, compter, dire l'heure et gérer les interactions quotidiennes de base avec confiance."
+        ],
+        "es": [
+          "Este curso está diseñado para estudiantes que nunca han estudiado francés. Comenzamos desde el principio: el alfabeto francés, sonidos únicos y las reglas de pronunciación que distinguen al francés de cualquier otro idioma.",
+          "Al final de este curso, podrás presentarte, contar, decir la hora y manejar interacciones cotidianas básicas con confianza."
+        ],
+        "ja": [
+          "フランス語を一度も学んだことのない方のためのコースです。フランス語のアルファベット、独特な音、他の言語と異なる発音規則から始めます。",
+          "コース終了時には、自己紹介、数を数える、時間を伝える、基本的な日常のやり取りを自信を持ってこなせるようになります。"
+        ],
+        "ko": [
+          "프랑스어를 한 번도 공부한 적 없는 학생을 위한 코스입니다. 프랑스어 알파벳, 독특한 소리, 다른 언어와 구별되는 발음 규칙부터 시작합니다.",
+          "코스가 끝나면 자기소개, 숫자 세기, 시간 말하기, 기본적인 일상 대화를 자신 있게 할 수 있습니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Pronounce French letters, accents, and nasal sounds correctly",
+          "Introduce yourself and ask basic questions about others",
+          "Count to 1000 and express dates, times, and schedules",
+          "Use masculine and feminine nouns with correct articles",
+          "Form simple sentences in the present tense",
+          "Greet, thank, and say goodbye in various social contexts"
+        ],
+        "zh-CN": [
+          "正确发出法语字母、重音和鼻音",
+          "自我介绍并向他人提出基本问题",
+          "数到1000，表达日期、时间和日程",
+          "正确使用阳性和阴性名词及冠词",
+          "用现在时构造简单句子",
+          "在各种社交场合问候、致谢和告别"
+        ],
+        "zh-TW": [
+          "正確發出法語字母、重音和鼻音",
+          "自我介紹並向他人提出基本問題",
+          "數到1000，表達日期、時間和日程",
+          "正確使用陽性和陰性名詞及冠詞",
+          "用現在時構造簡單句子",
+          "在各種社交場合問候、致謝和告別"
+        ],
+        "fr": [
+          "Prononcer correctement les lettres, accents et sons nasaux français",
+          "Se présenter et poser des questions de base",
+          "Compter jusqu'à 1000 et exprimer dates, heures et horaires",
+          "Utiliser les noms masculins et féminins avec les articles corrects",
+          "Former des phrases simples au présent",
+          "Saluer, remercier et dire au revoir dans divers contextes sociaux"
+        ],
+        "es": [
+          "Pronunciar correctamente letras, acentos y sonidos nasales franceses",
+          "Presentarte y hacer preguntas básicas sobre otros",
+          "Contar hasta 1000 y expresar fechas, horas y horarios",
+          "Usar sustantivos masculinos y femeninos con artículos correctos",
+          "Formar oraciones simples en presente",
+          "Saludar, agradecer y despedirse en diversos contextos sociales"
+        ],
+        "ja": [
+          "フランス語の文字、アクセント、鼻音を正しく発音する",
+          "自己紹介をし、相手に基本的な質問をする",
+          "1000まで数え、日付・時間・スケジュールを表現する",
+          "正しい冠詞で男性名詞と女性名詞を使う",
+          "現在形で簡単な文を作る",
+          "様々な社交場面で挨拶、感謝、別れの言葉を使う"
+        ],
+        "ko": [
+          "프랑스어 문자, 악센트, 비음을 정확하게 발음하기",
+          "자기소개하고 상대방에게 기본적인 질문하기",
+          "1000까지 세고 날짜, 시간, 일정 표현하기",
+          "올바른 관사로 남성 명사와 여성 명사 사용하기",
+          "현재 시제로 간단한 문장 만들기",
+          "다양한 사교 상황에서 인사, 감사, 작별 인사하기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Phonetics & the French Alphabet",
+            "zh-CN": "语音与法语字母",
+            "zh-TW": "語音與法語字母",
+            "fr": "Phonétique et alphabet français",
+            "es": "Fonética y el alfabeto francés",
+            "ja": "音声学とフランス語アルファベット",
+            "ko": "음성학과 프랑스어 알파벳"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "The French alphabet and accent marks",
+                "zh-CN": "法语字母和重音符号",
+                "zh-TW": "法語字母和重音符號",
+                "fr": "L'alphabet français et les accents",
+                "es": "El alfabeto francés y las marcas de acento",
+                "ja": "フランス語のアルファベットとアクセント記号",
+                "ko": "프랑스어 알파벳과 악센트 부호"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Vowel sounds and nasal sounds",
+                "zh-CN": "元音和鼻音",
+                "zh-TW": "母音和鼻音",
+                "fr": "Sons vocaliques et sons nasaux",
+                "es": "Sonidos vocálicos y nasales",
+                "ja": "母音と鼻音",
+                "ko": "모음과 비음"
+              }
+            },
+            {
+              "title": {
+                "en": "Silent letters and liaison rules",
+                "zh-CN": "不发音字母和连诵规则",
+                "zh-TW": "不發音字母和連誦規則",
+                "fr": "Lettres muettes et règles de liaison",
+                "es": "Letras mudas y reglas de enlace",
+                "ja": "黙字とリエゾンの規則",
+                "ko": "묵음 문자와 연음 규칙"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Greetings & Self-Introduction",
+            "zh-CN": "问候与自我介绍",
+            "zh-TW": "問候與自我介紹",
+            "fr": "Salutations et présentation",
+            "es": "Saludos y presentación",
+            "ja": "挨拶と自己紹介",
+            "ko": "인사와 자기소개"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Bonjour! Formal and informal greetings",
+                "zh-CN": "Bonjour！正式和非正式问候",
+                "zh-TW": "Bonjour！正式和非正式問候",
+                "fr": "Bonjour ! Salutations formelles et informelles",
+                "es": "¡Bonjour! Saludos formales e informales",
+                "ja": "Bonjour！フォーマルとインフォーマルな挨拶",
+                "ko": "Bonjour! 격식체와 비격식체 인사"
+              }
+            },
+            {
+              "title": {
+                "en": "Introducing yourself: name, age, nationality",
+                "zh-CN": "自我介绍：姓名、年龄、国籍",
+                "zh-TW": "自我介紹：姓名、年齡、國籍",
+                "fr": "Se présenter : nom, âge, nationalité",
+                "es": "Presentarse: nombre, edad, nacionalidad",
+                "ja": "自己紹介：名前、年齢、国籍",
+                "ko": "자기소개: 이름, 나이, 국적"
+              }
+            },
+            {
+              "title": {
+                "en": "Meeting people and asking simple questions",
+                "zh-CN": "认识他人并提出简单问题",
+                "zh-TW": "認識他人並提出簡單問題",
+                "fr": "Rencontrer des gens et poser des questions simples",
+                "es": "Conocer personas y hacer preguntas simples",
+                "ja": "人と出会い、簡単な質問をする",
+                "ko": "사람 만나기와 간단한 질문하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Polite expressions and social formulas",
+                "zh-CN": "礼貌用语和社交表达",
+                "zh-TW": "禮貌用語和社交表達",
+                "fr": "Expressions polies et formules sociales",
+                "es": "Expresiones corteses y fórmulas sociales",
+                "ja": "丁寧な表現と社交的な言い回し",
+                "ko": "공손한 표현과 사교적 표현"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Numbers, Time & Dates",
+            "zh-CN": "数字、时间与日期",
+            "zh-TW": "數字、時間與日期",
+            "fr": "Nombres, heure et dates",
+            "es": "Números, hora y fechas",
+            "ja": "数字、時間、日付",
+            "ko": "숫자, 시간, 날짜"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Numbers 0–1000",
+                "zh-CN": "数字 0–1000",
+                "zh-TW": "數字 0–1000",
+                "fr": "Nombres de 0 à 1000",
+                "es": "Números del 0 al 1000",
+                "ja": "0から1000までの数字",
+                "ko": "0부터 1000까지의 숫자"
+              }
+            },
+            {
+              "title": {
+                "en": "Telling the time",
+                "zh-CN": "报时间",
+                "zh-TW": "報時間",
+                "fr": "Dire l'heure",
+                "es": "Decir la hora",
+                "ja": "時間の伝え方",
+                "ko": "시간 말하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Days, months, and seasons",
+                "zh-CN": "星期、月份和季节",
+                "zh-TW": "星期、月份和季節",
+                "fr": "Jours, mois et saisons",
+                "es": "Días, meses y estaciones",
+                "ja": "曜日、月、季節",
+                "ko": "요일, 월, 계절"
+              }
+            },
+            {
+              "title": {
+                "en": "Making simple plans and appointments",
+                "zh-CN": "制定简单计划和约会",
+                "zh-TW": "制定簡單計劃和約會",
+                "fr": "Faire des plans et des rendez-vous simples",
+                "es": "Hacer planes y citas simples",
+                "ja": "簡単な予定や約束を立てる",
+                "ko": "간단한 계획과 약속 잡기"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Everyday Basics",
+            "zh-CN": "日常基础",
+            "zh-TW": "日常基礎",
+            "fr": "Bases du quotidien",
+            "es": "Bases cotidianas",
+            "ja": "日常の基礎",
+            "ko": "일상 기초"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Colours, clothing, and physical descriptions",
+                "zh-CN": "颜色、服装和外貌描述",
+                "zh-TW": "顏色、服裝和外貌描述",
+                "fr": "Couleurs, vêtements et descriptions physiques",
+                "es": "Colores, ropa y descripciones físicas",
+                "ja": "色、衣服、外見の描写",
+                "ko": "색상, 의류, 외모 묘사"
+              }
+            },
+            {
+              "title": {
+                "en": "Food and drink vocabulary",
+                "zh-CN": "食物和饮品词汇",
+                "zh-TW": "食物和飲品詞彙",
+                "fr": "Vocabulaire de la nourriture et des boissons",
+                "es": "Vocabulario de comida y bebida",
+                "ja": "食べ物と飲み物の語彙",
+                "ko": "음식과 음료 어휘"
+              }
+            },
+            {
+              "title": {
+                "en": "Course review and oral practice",
+                "zh-CN": "课程复习和口语练习",
+                "zh-TW": "課程複習和口語練習",
+                "fr": "Révision du cours et pratique orale",
+                "es": "Revisión del curso y práctica oral",
+                "ja": "コース復習と口頭練習",
+                "ko": "코스 복습과 구술 연습"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "slug": "a1-foundation",
+      "cefr": "A1",
+      "levelRange": "A1",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "A1 Foundation",
+        "fr": "A1 Fondation",
+        "zh-CN": "A1 入门班",
+        "zh-TW": "A1 入門班",
+        "es": "A1 Fundación",
+        "ja": "A1 基礎クラス",
+        "ko": "A1 기초반"
+      },
+      "tagline": {
+        "en": "Build a solid A1 foundation. Everyday vocabulary and simple sentences.",
+        "fr": "Construisez une base solide en A1. Vocabulaire quotidien et phrases simples.",
+        "zh-CN": "夯实A1基础，掌握日常词汇和简单句型。",
+        "zh-TW": "夯實A1基礎，掌握日常詞彙和簡單句型。",
+        "es": "Construye una base sólida en A1. Vocabulario cotidiano y frases simples.",
+        "ja": "A1の基礎を固める。日常語彙とシンプルな文章。",
+        "ko": "A1 기초를 다집니다. 일상 어휘와 간단한 문장."
+      },
+      "price": 719,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "absolute-beginner",
+      "nextCourse": "a2-elementary",
+      "badge": null,
+      "about": {
+        "en": "Build a solid A1 foundation in French. This course expands your vocabulary, introduces core grammar patterns, and develops the confidence you need for real everyday conversations.",
+        "zh-CN": "夯实法语 A1 基础。本课程扩展词汇量，引入核心语法模式，培养你在日常对话中所需的信心。",
+        "zh-TW": "夯實法語 A1 基礎。本課程擴充套件詞彙量，引入核心語法模式，培養你在日常對話中所需的信心。",
+        "fr": "Construisez une base solide en français au niveau A1. Ce cours élargit votre vocabulaire, introduit les structures grammaticales essentielles et développe la confiance nécessaire pour les conversations quotidiennes.",
+        "es": "Construye una base sólida en francés A1. Este curso amplía tu vocabulario, introduce patrones gramaticales esenciales y desarrolla la confianza que necesitas para conversaciones cotidianas reales.",
+        "ja": "フランス語A1の確かな基礎を築きます。語彙を広げ、基本的な文法パターンを導入し、実際の日常会話に必要な自信を育てます。",
+        "ko": "프랑스어 A1의 탄탄한 기초를 쌓습니다. 어휘를 넓히고, 핵심 문법 패턴을 도입하며, 실제 일상 대화에 필요한 자신감을 키웁니다."
+      },
+      "description": {
+        "en": [
+          "At this level, you already know a few French basics. This course consolidates that foundation and introduces the grammar and vocabulary you need to handle a wide range of everyday situations.",
+          "You will practise speaking, listening, reading, and writing — with a strong emphasis on natural communication from the very first session."
+        ],
+        "zh-CN": [
+          "在这个级别，你已经掌握了一些法语基础。本课程巩固这些基础，并引入处理各种日常情境所需的语法和词汇。",
+          "你将练习听说读写——从第一节课起就强调自然交流。"
+        ],
+        "zh-TW": [
+          "在這個級別，你已經掌握了一些法語基礎。本課程鞏固這些基礎，並引入處理各種日常情境所需的語法和詞彙。",
+          "你將練習聽說讀寫——從第一節課起就強調自然交流。"
+        ],
+        "fr": [
+          "À ce niveau, vous connaissez déjà quelques bases du français. Ce cours consolide ces fondations et introduit la grammaire et le vocabulaire nécessaires pour gérer un large éventail de situations quotidiennes.",
+          "Vous pratiquerez l'expression orale, la compréhension orale, la lecture et l'écriture — avec un accent fort sur la communication naturelle dès la première séance."
+        ],
+        "es": [
+          "En este nivel, ya conoces algunos conceptos básicos del francés. Este curso consolida esa base e introduce la gramática y el vocabulario necesarios para manejar una amplia gama de situaciones cotidianas.",
+          "Practicarás hablar, escuchar, leer y escribir — con un fuerte énfasis en la comunicación natural desde la primera sesión."
+        ],
+        "ja": [
+          "このレベルでは、フランス語の基礎をすでにいくつか知っています。このコースはその基礎を固め、幅広い日常場面に対応するための文法と語彙を導入します。",
+          "最初のセッションから自然なコミュニケーションを重視し、話す・聞く・読む・書くを練習します。"
+        ],
+        "ko": [
+          "이 레벨에서는 프랑스어 기초를 이미 알고 있습니다. 이 코스는 그 기초를 다지고 다양한 일상 상황에 대처하는 데 필요한 문법과 어휘를 도입합니다.",
+          "첫 세션부터 자연스러운 의사소통을 강조하며 말하기, 듣기, 읽기, 쓰기를 연습합니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Describe your daily routine and personal life in French",
+          "Talk about your family, hobbies, and preferences",
+          "Use definite, indefinite, and partitive articles correctly",
+          "Conjugate regular -er, -ir, and -re verbs in the present tense",
+          "Ask and answer questions about time, place, and quantity",
+          "Write short messages and simple texts in French"
+        ],
+        "zh-CN": [
+          "用法语描述你的日常生活和个人情况",
+          "谈论家庭、爱好和偏好",
+          "正确使用定冠词、不定冠词和部分冠词",
+          "用现在时变位规则动词 -er、-ir 和 -re",
+          "就时间、地点和数量提问和回答",
+          "用法语写简短消息和简单文本"
+        ],
+        "zh-TW": [
+          "用法語描述你的日常生活和個人情況",
+          "談論家庭、愛好和偏好",
+          "正確使用定冠詞、不定冠詞和部分冠詞",
+          "用現在時變位規則動詞 -er、-ir 和 -re",
+          "就時間、地點和數量提問和回答",
+          "用法語寫簡短訊息和簡單文字"
+        ],
+        "fr": [
+          "Décrire votre routine quotidienne et votre vie personnelle en français",
+          "Parler de votre famille, vos loisirs et vos préférences",
+          "Utiliser correctement les articles définis, indéfinis et partitifs",
+          "Conjuguer les verbes réguliers en -er, -ir et -re au présent",
+          "Poser et répondre à des questions sur le temps, le lieu et la quantité",
+          "Écrire des messages courts et des textes simples en français"
+        ],
+        "es": [
+          "Describir tu rutina diaria y vida personal en francés",
+          "Hablar sobre tu familia, pasatiempos y preferencias",
+          "Usar correctamente artículos definidos, indefinidos y partitivos",
+          "Conjugar verbos regulares -er, -ir y -re en presente",
+          "Hacer y responder preguntas sobre tiempo, lugar y cantidad",
+          "Escribir mensajes cortos y textos simples en francés"
+        ],
+        "ja": [
+          "フランス語で日常のルーティンや個人的な生活を描写する",
+          "家族、趣味、好みについて話す",
+          "定冠詞、不定冠詞、部分冠詞を正しく使う",
+          "現在形で規則動詞-er、-ir、-reを活用する",
+          "時間、場所、量についての質問をし、答える",
+          "フランス語で短いメッセージや簡単なテキストを書く"
+        ],
+        "ko": [
+          "프랑스어로 일상 루틴과 개인 생활 묘사하기",
+          "가족, 취미, 선호도에 대해 이야기하기",
+          "정관사, 부정관사, 부분관사를 올바르게 사용하기",
+          "현재 시제로 규칙 동사 -er, -ir, -re 활용하기",
+          "시간, 장소, 양에 대한 질문하고 답하기",
+          "프랑스어로 짧은 메시지와 간단한 텍스트 쓰기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Daily Life & Routines",
+            "zh-CN": "日常生活与作息",
+            "zh-TW": "日常生活與作息",
+            "fr": "Vie quotidienne et routines",
+            "es": "Vida diaria y rutinas",
+            "ja": "日常生活とルーティン",
+            "ko": "일상생활과 루틴"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "My daily schedule: verbs and time expressions",
+                "zh-CN": "我的日程：动词和时间表达",
+                "zh-TW": "我的日程：動詞和時間表達",
+                "fr": "Mon emploi du temps : verbes et expressions temporelles",
+                "es": "Mi horario: verbos y expresiones de tiempo",
+                "ja": "私のスケジュール：動詞と時間表現",
+                "ko": "나의 일정: 동사와 시간 표현"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Talking about home and the neighbourhood",
+                "zh-CN": "谈论家和社区",
+                "zh-TW": "談論家和社群",
+                "fr": "Parler de la maison et du quartier",
+                "es": "Hablar sobre el hogar y el vecindario",
+                "ja": "家と近所について話す",
+                "ko": "집과 동네에 대해 이야기하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Shopping for food and everyday items",
+                "zh-CN": "购买食物和日用品",
+                "zh-TW": "購買食物和日用品",
+                "fr": "Faire les courses alimentaires et quotidiennes",
+                "es": "Compras de alimentos y artículos cotidianos",
+                "ja": "食料品と日用品の買い物",
+                "ko": "식료품과 일용품 쇼핑"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Family & Social Life",
+            "zh-CN": "家庭与社交生活",
+            "zh-TW": "家庭與社交生活",
+            "fr": "Famille et vie sociale",
+            "es": "Familia y vida social",
+            "ja": "家族と社会生活",
+            "ko": "가족과 사회생활"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Describing family members and relationships",
+                "zh-CN": "描述家庭成员和关系",
+                "zh-TW": "描述家庭成員和關係",
+                "fr": "Décrire les membres de la famille et les relations",
+                "es": "Describir miembros de la familia y relaciones",
+                "ja": "家族と関係の描写",
+                "ko": "가족 구성원과 관계 묘사"
+              }
+            },
+            {
+              "title": {
+                "en": "Hobbies, sports, and leisure activities",
+                "zh-CN": "爱好、运动和休闲活动",
+                "zh-TW": "愛好、運動和休閒活動",
+                "fr": "Loisirs, sports et activités de détente",
+                "es": "Pasatiempos, deportes y actividades de ocio",
+                "ja": "趣味、スポーツ、レジャー活動",
+                "ko": "취미, 스포츠, 여가 활동"
+              }
+            },
+            {
+              "title": {
+                "en": "Expressing likes and dislikes with aimer",
+                "zh-CN": "用 aimer 表达喜好",
+                "zh-TW": "用 aimer 表達喜好",
+                "fr": "Exprimer ses goûts avec aimer",
+                "es": "Expresar gustos con aimer",
+                "ja": "aimerで好みを表現する",
+                "ko": "aimer로 좋아하는 것 표현하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Making and responding to invitations",
+                "zh-CN": "发出和回应邀请",
+                "zh-TW": "發出和回應邀請",
+                "fr": "Faire et répondre à des invitations",
+                "es": "Hacer y responder invitaciones",
+                "ja": "招待をする・応じる",
+                "ko": "초대하기와 응하기"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Core Grammar Foundations",
+            "zh-CN": "核心语法基础",
+            "zh-TW": "核心語法基礎",
+            "fr": "Bases de grammaire",
+            "es": "Bases de gramática",
+            "ja": "基礎文法",
+            "ko": "기초 문법"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Articles: definite, indefinite, and partitive",
+                "zh-CN": "冠词：定冠词、不定冠词和部分冠词",
+                "zh-TW": "冠詞：定冠詞、不定冠詞和部分冠詞",
+                "fr": "Articles : définis, indéfinis et partitifs",
+                "es": "Artículos: definidos, indefinidos y partitivos",
+                "ja": "冠詞：定冠詞、不定冠詞、部分冠詞",
+                "ko": "관사: 정관사, 부정관사, 부분관사"
+              }
+            },
+            {
+              "title": {
+                "en": "Regular verb conjugation: -er, -ir, -re",
+                "zh-CN": "规则动词变位：-er、-ir、-re",
+                "zh-TW": "規則動詞變位：-er、-ir、-re",
+                "fr": "Conjugaison des verbes réguliers : -er, -ir, -re",
+                "es": "Conjugación de verbos regulares: -er, -ir, -re",
+                "ja": "規則動詞の活用：-er、-ir、-re",
+                "ko": "규칙 동사 활용: -er, -ir, -re"
+              }
+            },
+            {
+              "title": {
+                "en": "Adjective agreement and placement",
+                "zh-CN": "形容词的性数配合和位置",
+                "zh-TW": "形容詞的性數配合和位置",
+                "fr": "Accord et placement des adjectifs",
+                "es": "Concordancia y posición de adjetivos",
+                "ja": "形容詞の性数一致と位置",
+                "ko": "형용사의 성수 일치와 위치"
+              }
+            },
+            {
+              "title": {
+                "en": "Negation and basic question forms",
+                "zh-CN": "否定句和基本疑问句",
+                "zh-TW": "否定句和基本疑問句",
+                "fr": "Négation et formes interrogatives de base",
+                "es": "Negación y formas interrogativas básicas",
+                "ja": "否定文と基本的な疑問文",
+                "ko": "부정문과 기본 의문문"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Putting It Together",
+            "zh-CN": "综合运用",
+            "zh-TW": "綜合運用",
+            "fr": "Mise en pratique",
+            "es": "Puesta en práctica",
+            "ja": "まとめ",
+            "ko": "종합 연습"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Travel vocabulary: transport and directions",
+                "zh-CN": "旅行词汇：交通和方向",
+                "zh-TW": "旅行詞彙：交通和方向",
+                "fr": "Vocabulaire du voyage : transports et directions",
+                "es": "Vocabulario de viaje: transporte y direcciones",
+                "ja": "旅行語彙：交通と道案内",
+                "ko": "여행 어휘: 교통과 길 안내"
+              }
+            },
+            {
+              "title": {
+                "en": "At the restaurant and café",
+                "zh-CN": "在餐厅和咖啡馆",
+                "zh-TW": "在餐廳和咖啡館",
+                "fr": "Au restaurant et au café",
+                "es": "En el restaurante y el café",
+                "ja": "レストランとカフェで",
+                "ko": "레스토랑과 카페에서"
+              }
+            },
+            {
+              "title": {
+                "en": "Oral review and assessment",
+                "zh-CN": "口语复习和评估",
+                "zh-TW": "口語複習和評估",
+                "fr": "Révision orale et évaluation",
+                "es": "Revisión oral y evaluación",
+                "ja": "口頭復習と評価",
+                "ko": "구술 복습과 평가"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "slug": "a2-elementary",
+      "cefr": "A2",
+      "levelRange": "A1 → A2",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "A2 Elementary",
+        "fr": "A2 Élémentaire",
+        "zh-CN": "A2 初级班",
+        "zh-TW": "A2 初級班",
+        "es": "A2 Elemental",
+        "ja": "A2 初級クラス",
+        "ko": "A2 초급반"
+      },
+      "tagline": {
+        "en": "Handle everyday situations. Travel, shopping, and simple social interactions.",
+        "fr": "Gérez les situations du quotidien. Voyages, courses et interactions sociales simples.",
+        "zh-CN": "应对日常场景，旅行、购物和简单社交对话。",
+        "zh-TW": "應對日常場景，旅行、購物和簡單社交對話。",
+        "es": "Maneja situaciones cotidianas. Viajes, compras e interacciones sociales simples.",
+        "ja": "日常の場面をこなす。旅行、買い物、簡単な社交。",
+        "ko": "일상적인 상황을 처리합니다. 여행, 쇼핑, 간단한 사교."
+      },
+      "price": 769,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "a1-foundation",
+      "nextCourse": "a2-consolidation",
+      "badge": null,
+      "about": {
+        "en": "Handle the everyday situations you will actually encounter — travel, shopping, social interactions. This course builds the vocabulary and grammar to manage them independently and with growing confidence.",
+        "zh-CN": "应对你实际会遇到的日常情境——旅行、购物、社交互动。本课程帮助你建立独立应对这些场景的词汇和语法能力。",
+        "zh-TW": "應對你實際會遇到的日常情境——旅行、購物、社互動動。本課程幫助你建立獨立應對這些場景的詞彙和語法能力。",
+        "fr": "Gérez les situations quotidiennes que vous rencontrerez réellement — voyages, achats, interactions sociales. Ce cours développe le vocabulaire et la grammaire pour les gérer de manière autonome et avec une confiance croissante.",
+        "es": "Maneja las situaciones cotidianas que realmente encontrarás — viajes, compras, interacciones sociales. Este curso desarrolla el vocabulario y la gramática para manejarlas de forma independiente y con creciente confianza.",
+        "ja": "実際に遭遇する日常場面に対応します — 旅行、買い物、社交。このコースは、それらを自立的に、自信を持って対処するための語彙と文法を構築します。",
+        "ko": "실제로 마주치는 일상 상황에 대처합니다 — 여행, 쇼핑, 사교. 이 코스는 이러한 상황을 독립적으로, 점점 더 자신 있게 처리하기 위한 어휘와 문법을 구축합니다."
+      },
+      "description": {
+        "en": [
+          "This course takes you beyond the basics into real communicative situations. You will learn to navigate travel, services, and social life in French with increasing independence.",
+          "Special attention is given to listening comprehension and spoken fluency — the two skills that make the biggest difference in real-life French interaction."
+        ],
+        "zh-CN": [
+          "本课程带你超越基础，进入真实的交际情境。你将学会用法语独立应对旅行、服务和社交生活。",
+          "特别注重听力理解和口语流利度——这两项技能在实际法语交流中最为关键。"
+        ],
+        "zh-TW": [
+          "本課程帶你超越基礎，進入真實的交際情境。你將學會用法語獨立應對旅行、服務和社交生活。",
+          "特別注重聽力理解和口語流利度——這兩項技能在實際法語交流中最為關鍵。"
+        ],
+        "fr": [
+          "Ce cours vous emmène au-delà des bases vers de vraies situations de communication. Vous apprendrez à naviguer dans les voyages, les services et la vie sociale en français avec une indépendance croissante.",
+          "Une attention particulière est portée à la compréhension orale et à la fluidité — les deux compétences qui font la plus grande différence dans l'interaction réelle en français."
+        ],
+        "es": [
+          "Este curso te lleva más allá de lo básico hacia situaciones comunicativas reales. Aprenderás a navegar viajes, servicios y vida social en francés con creciente independencia.",
+          "Se presta especial atención a la comprensión auditiva y la fluidez oral — las dos habilidades que marcan la mayor diferencia en la interacción real en francés."
+        ],
+        "ja": [
+          "このコースは基礎を超えて、実際のコミュニケーション場面へと導きます。フランス語で旅行、サービス、社会生活をますます自立的にこなせるようになります。",
+          "リスニング力と会話の流暢さに特に注意を払います — 実際のフランス語でのやり取りで最も大きな違いを生む2つのスキルです。"
+        ],
+        "ko": [
+          "이 코스는 기초를 넘어 실제 의사소통 상황으로 안내합니다. 프랑스어로 여행, 서비스, 사회생활을 점점 더 독립적으로 해낼 수 있게 됩니다.",
+          "듣기 이해력과 말하기 유창성에 특별한 주의를 기울입니다 — 실제 프랑스어 상호작용에서 가장 큰 차이를 만드는 두 가지 기술입니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Narrate past events using the passé composé",
+          "Describe people, places, and experiences in detail",
+          "Handle travel situations: hotels, transport, and unexpected problems",
+          "Understand and use common French idiomatic expressions",
+          "Compare objects and opinions using comparatives and superlatives",
+          "Write a short paragraph or informal letter in French"
+        ],
+        "zh-CN": [
+          "使用复合过去时叙述过去的事件",
+          "详细描述人物、地点和经历",
+          "处理旅行情境：酒店、交通和突发问题",
+          "理解和使用常见法语惯用表达",
+          "使用比较级和最高级比较事物和观点",
+          "用法语写短段落或非正式信件"
+        ],
+        "zh-TW": [
+          "使用複合過去時敘述過去的事件",
+          "詳細描述人物、地點和經歷",
+          "處理旅行情境：酒店、交通和突發問題",
+          "理解和使用常見法語慣用表達",
+          "使用比較級和最高階比較事物和觀點",
+          "用法語寫短段落或非正式信件"
+        ],
+        "fr": [
+          "Raconter des événements passés au passé composé",
+          "Décrire des personnes, des lieux et des expériences en détail",
+          "Gérer les situations de voyage : hôtels, transports et problèmes imprévus",
+          "Comprendre et utiliser les expressions idiomatiques françaises courantes",
+          "Comparer des objets et des opinions avec les comparatifs et superlatifs",
+          "Écrire un court paragraphe ou une lettre informelle en français"
+        ],
+        "es": [
+          "Narrar eventos pasados usando el passé composé",
+          "Describir personas, lugares y experiencias en detalle",
+          "Manejar situaciones de viaje: hoteles, transporte y problemas inesperados",
+          "Comprender y usar expresiones idiomáticas francesas comunes",
+          "Comparar objetos y opiniones usando comparativos y superlativos",
+          "Escribir un párrafo corto o carta informal en francés"
+        ],
+        "ja": [
+          "複合過去形を使って過去の出来事を語る",
+          "人、場所、経験を詳しく描写する",
+          "旅行場面に対応する：ホテル、交通、予期せぬ問題",
+          "一般的なフランス語の慣用表現を理解し使う",
+          "比較級と最上級を使って物や意見を比較する",
+          "フランス語で短い段落やカジュアルな手紙を書く"
+        ],
+        "ko": [
+          "복합과거를 사용하여 과거 사건 서술하기",
+          "사람, 장소, 경험을 상세히 묘사하기",
+          "여행 상황 대처: 호텔, 교통, 예상치 못한 문제",
+          "일반적인 프랑스어 관용 표현 이해하고 사용하기",
+          "비교급과 최상급으로 사물과 의견 비교하기",
+          "프랑스어로 짧은 단락이나 비공식 편지 쓰기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Talking About the Past",
+            "zh-CN": "谈论过去",
+            "zh-TW": "談論過去",
+            "fr": "Parler du passé",
+            "es": "Hablar del pasado",
+            "ja": "過去について話す",
+            "ko": "과거에 대해 이야기하기"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Introduction to the passé composé",
+                "zh-CN": "复合过去时入门",
+                "zh-TW": "複合過去時入門",
+                "fr": "Introduction au passé composé",
+                "es": "Introducción al passé composé",
+                "ja": "複合過去形の導入",
+                "ko": "복합과거 소개"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Irregular past participles",
+                "zh-CN": "不规则过去分词",
+                "zh-TW": "不規則過去分詞",
+                "fr": "Participes passés irréguliers",
+                "es": "Participios pasados irregulares",
+                "ja": "不規則過去分詞",
+                "ko": "불규칙 과거분사"
+              }
+            },
+            {
+              "title": {
+                "en": "Être vs. avoir as auxiliary verbs",
+                "zh-CN": "être 与 avoir 作助动词",
+                "zh-TW": "être 與 avoir 作助動詞",
+                "fr": "Être vs. avoir comme auxiliaires",
+                "es": "Être vs. avoir como auxiliares",
+                "ja": "êtreとavoirの助動詞としての使い分け",
+                "ko": "être vs. avoir 조동사"
+              }
+            },
+            {
+              "title": {
+                "en": "Narrating a story or experience",
+                "zh-CN": "叙述故事或经历",
+                "zh-TW": "敘述故事或經歷",
+                "fr": "Raconter une histoire ou une expérience",
+                "es": "Narrar una historia o experiencia",
+                "ja": "物語や経験を語る",
+                "ko": "이야기나 경험 서술하기"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Travel & Services",
+            "zh-CN": "旅行与服务",
+            "zh-TW": "旅行與服務",
+            "fr": "Voyages et services",
+            "es": "Viajes y servicios",
+            "ja": "旅行とサービス",
+            "ko": "여행과 서비스"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "At the hotel: checking in and out",
+                "zh-CN": "在酒店：入住和退房",
+                "zh-TW": "在酒店：入住和退房",
+                "fr": "À l'hôtel : arrivée et départ",
+                "es": "En el hotel: llegada y salida",
+                "ja": "ホテルで：チェックインとチェックアウト",
+                "ko": "호텔에서: 체크인과 체크아웃"
+              }
+            },
+            {
+              "title": {
+                "en": "Transport: tickets, schedules, and directions",
+                "zh-CN": "交通：车票、时刻表和方向",
+                "zh-TW": "交通：車票、時刻表和方向",
+                "fr": "Transports : billets, horaires et directions",
+                "es": "Transporte: billetes, horarios y direcciones",
+                "ja": "交通：チケット、時刻表、道案内",
+                "ko": "교통: 티켓, 시간표, 길 안내"
+              }
+            },
+            {
+              "title": {
+                "en": "Handling problems and making requests politely",
+                "zh-CN": "礼貌地处理问题和提出请求",
+                "zh-TW": "禮貌地處理問題和提出請求",
+                "fr": "Gérer les problèmes et faire des demandes poliment",
+                "es": "Manejar problemas y hacer solicitudes cortésmente",
+                "ja": "丁寧に問題に対処し、リクエストをする",
+                "ko": "정중하게 문제 처리하고 요청하기"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "People & Descriptions",
+            "zh-CN": "人物与描述",
+            "zh-TW": "人物與描述",
+            "fr": "Personnes et descriptions",
+            "es": "Personas y descripciones",
+            "ja": "人物と描写",
+            "ko": "사람과 묘사"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Physical and personality descriptions",
+                "zh-CN": "外貌和性格描述",
+                "zh-TW": "外貌和性格描述",
+                "fr": "Descriptions physiques et de personnalité",
+                "es": "Descripciones físicas y de personalidad",
+                "ja": "外見と性格の描写",
+                "ko": "외모와 성격 묘사"
+              }
+            },
+            {
+              "title": {
+                "en": "Comparatives and superlatives",
+                "zh-CN": "比较级和最高级",
+                "zh-TW": "比較級和最高階",
+                "fr": "Comparatifs et superlatifs",
+                "es": "Comparativos y superlativos",
+                "ja": "比較級と最上級",
+                "ko": "비교급과 최상급"
+              }
+            },
+            {
+              "title": {
+                "en": "Clothing, shopping, and prices",
+                "zh-CN": "服装、购物和价格",
+                "zh-TW": "服裝、購物和價格",
+                "fr": "Vêtements, achats et prix",
+                "es": "Ropa, compras y precios",
+                "ja": "衣服、買い物、価格",
+                "ko": "의류, 쇼핑, 가격"
+              }
+            },
+            {
+              "title": {
+                "en": "Health and body vocabulary",
+                "zh-CN": "健康和身体词汇",
+                "zh-TW": "健康和身體詞彙",
+                "fr": "Vocabulaire de la santé et du corps",
+                "es": "Vocabulario de salud y cuerpo",
+                "ja": "健康と身体の語彙",
+                "ko": "건강과 신체 어휘"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Social Communication",
+            "zh-CN": "社交沟通",
+            "zh-TW": "社交溝通",
+            "fr": "Communication sociale",
+            "es": "Comunicación social",
+            "ja": "社交コミュニケーション",
+            "ko": "사교 커뮤니케이션"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Expressing opinions and preferences",
+                "zh-CN": "表达观点和偏好",
+                "zh-TW": "表達觀點和偏好",
+                "fr": "Exprimer des opinions et des préférences",
+                "es": "Expresar opiniones y preferencias",
+                "ja": "意見と好みを表現する",
+                "ko": "의견과 선호도 표현하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Phone and written communication basics",
+                "zh-CN": "电话和书面沟通基础",
+                "zh-TW": "電話和書面溝通基礎",
+                "fr": "Communication téléphonique et écrite de base",
+                "es": "Comunicación telefónica y escrita básica",
+                "ja": "電話と書面の基本的なコミュニケーション",
+                "ko": "전화와 서면 기본 커뮤니케이션"
+              }
+            },
+            {
+              "title": {
+                "en": "Oral review and practice scenarios",
+                "zh-CN": "口语复习和情景练习",
+                "zh-TW": "口語複習和情景練習",
+                "fr": "Révision orale et scénarios de pratique",
+                "es": "Revisión oral y escenarios de práctica",
+                "ja": "口頭復習と練習シナリオ",
+                "ko": "구술 복습과 연습 시나리오"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "slug": "a2-consolidation",
+      "cefr": "A2+",
+      "levelRange": "A2 Consolidation",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "A2 Consolidation",
+        "fr": "A2 Consolidation",
+        "zh-CN": "A2 强化班",
+        "zh-TW": "A2 強化班",
+        "es": "A2 Consolidación",
+        "ja": "A2 強化クラス",
+        "ko": "A2 강화반"
+      },
+      "tagline": {
+        "en": "Solidify your A2 level. Expand grammar, vocabulary, and spoken fluency.",
+        "fr": "Consolidez votre niveau A2. Grammaire, vocabulaire et aisance à l'oral.",
+        "zh-CN": "巩固A2水平，扩展语法、词汇和口语流利度。",
+        "zh-TW": "鞏固A2水平，擴展語法、詞彙和口語流利度。",
+        "es": "Consolida tu nivel A2. Amplía gramática, vocabulario y fluidez oral.",
+        "ja": "A2レベルを固める。文法、語彙、会話の流暢さを伸ばす。",
+        "ko": "A2 수준을 다집니다. 문법, 어휘, 말하기 유창성 향상."
+      },
+      "price": 769,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "a2-elementary",
+      "nextCourse": "b1-intermediate",
+      "badge": null,
+      "about": {
+        "en": "Strengthen and consolidate your A2 French before advancing to B1. This course fills grammar gaps, expands vocabulary, and develops the fluency needed to transition confidently to the intermediate level.",
+        "zh-CN": "在进入 B1 之前巩固和强化你的 A2 法语水平。本课程填补语法空白，扩展词汇量，培养自信过渡到中级所需的流利度。",
+        "zh-TW": "在進入 B1 之前鞏固和強化你的 A2 法語水平。本課程填補語法空白，擴充套件詞彙量，培養自信過渡到中級所需的流利度。",
+        "fr": "Renforcez et consolidez votre français A2 avant de passer au B1. Ce cours comble les lacunes grammaticales, élargit le vocabulaire et développe la fluidité nécessaire pour passer au niveau intermédiaire avec confiance.",
+        "es": "Refuerza y consolida tu francés A2 antes de avanzar al B1. Este curso llena vacíos gramaticales, amplía el vocabulario y desarrolla la fluidez necesaria para pasar al nivel intermedio con confianza.",
+        "ja": "B1に進む前にA2フランス語を強化・定着させます。文法の穴を埋め、語彙を広げ、中級レベルへ自信を持って移行するために必要な流暢さを育てます。",
+        "ko": "B1으로 진행하기 전에 A2 프랑스어를 강화하고 정착시킵니다. 문법 공백을 메우고, 어휘를 넓히며, 중급으로 자신 있게 전환하는 데 필요한 유창성을 키웁니다."
+      },
+      "description": {
+        "en": [
+          "The A2 Consolidation course is for students who have completed A2 Elementary but want to feel fully secure before moving forward. We revisit the most common sticking points and build greater accuracy.",
+          "This course puts special emphasis on spoken fluency and listening — the skills that are most important for reaching B1."
+        ],
+        "zh-CN": [
+          "A2 强化课程适合已完成 A2 初级但希望在继续前进之前感到完全有把握的学生。我们重新审视最常见的难点，提高准确性。",
+          "本课程特别强调口语流利度和听力——这是达到 B1 最重要的技能。"
+        ],
+        "zh-TW": [
+          "A2 強化課程適合已完成 A2 初級但希望在繼續前進之前感到完全有把握的學生。我們重新審視最常見的難點，提高準確性。",
+          "本課程特別強調口語流利度和聽力——這是達到 B1 最重要的技能。"
+        ],
+        "fr": [
+          "Le cours de consolidation A2 est destiné aux étudiants qui ont terminé le A2 élémentaire mais souhaitent se sentir pleinement à l'aise avant de progresser. Nous revisitons les points de blocage les plus courants et développons une plus grande précision.",
+          "Ce cours met un accent particulier sur la fluidité orale et la compréhension — les compétences les plus importantes pour atteindre le B1."
+        ],
+        "es": [
+          "El curso de consolidación A2 es para estudiantes que han completado A2 Elemental pero quieren sentirse completamente seguros antes de avanzar. Revisamos los puntos de bloqueo más comunes y desarrollamos mayor precisión.",
+          "Este curso pone especial énfasis en la fluidez oral y la comprensión — las habilidades más importantes para alcanzar el B1."
+        ],
+        "ja": [
+          "A2定着コースは、A2初級を修了したが、先に進む前に完全に自信を持ちたい学生向けです。最も一般的なつまずきポイントを見直し、より高い正確性を構築します。",
+          "このコースは口頭の流暢さとリスニングに特に重点を置いています — B1到達に最も重要なスキルです。"
+        ],
+        "ko": [
+          "A2 정착 코스는 A2 초급을 완료했지만 앞으로 나아가기 전에 완전히 확신을 갖고 싶은 학생을 위한 것입니다. 가장 일반적인 걸림돌을 재검토하고 더 높은 정확성을 구축합니다.",
+          "이 코스는 구술 유창성과 듣기에 특별히 중점을 둡니다 — B1 도달에 가장 중요한 기술입니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Use the imparfait alongside the passé composé for richer storytelling",
+          "Master pronouns: direct, indirect, y, and en",
+          "Understand and use common French idiomatic expressions",
+          "Express obligation, ability, and permission with modal verbs",
+          "Write structured paragraphs with clear cohesion",
+          "Build speed and accuracy in everyday spoken French"
+        ],
+        "zh-CN": [
+          "将未完成过去时与复合过去时结合使用，丰富叙事",
+          "掌握代词：直接宾语、间接宾语、y 和 en",
+          "理解和使用常见法语惯用表达",
+          "用情态动词表达义务、能力和许可",
+          "写出结构清晰、连贯的段落",
+          "提高日常法语口语的速度和准确性"
+        ],
+        "zh-TW": [
+          "將未完成過去時與複合過去時結合使用，豐富敘事",
+          "掌握代詞：直接賓語、間接賓語、y 和 en",
+          "理解和使用常見法語慣用表達",
+          "用情態動詞表達義務、能力和許可",
+          "寫出結構清晰、連貫的段落",
+          "提高日常法語口語的速度和準確性"
+        ],
+        "fr": [
+          "Utiliser l'imparfait avec le passé composé pour enrichir les récits",
+          "Maîtriser les pronoms : directs, indirects, y et en",
+          "Comprendre et utiliser les expressions idiomatiques françaises courantes",
+          "Exprimer l'obligation, la capacité et la permission avec les verbes modaux",
+          "Écrire des paragraphes structurés avec une cohésion claire",
+          "Développer la vitesse et la précision en français oral quotidien"
+        ],
+        "es": [
+          "Usar el imparfait junto con el passé composé para narrativas más ricas",
+          "Dominar pronombres: directos, indirectos, y, en",
+          "Comprender y usar expresiones idiomáticas francesas comunes",
+          "Expresar obligación, capacidad y permiso con verbos modales",
+          "Escribir párrafos estructurados con cohesión clara",
+          "Desarrollar velocidad y precisión en francés oral cotidiano"
+        ],
+        "ja": [
+          "半過去形と複合過去形を組み合わせてより豊かな物語を語る",
+          "代名詞をマスターする：直接目的語、間接目的語、y、en",
+          "一般的なフランス語の慣用表現を理解し使う",
+          "法助動詞で義務、能力、許可を表現する",
+          "明確な結束性のある構造化された段落を書く",
+          "日常フランス語会話のスピードと正確性を向上させる"
+        ],
+        "ko": [
+          "반과거와 복합과거를 결합하여 더 풍부한 서사 만들기",
+          "대명사 마스터: 직접목적어, 간접목적어, y, en",
+          "일반적인 프랑스어 관용 표현 이해하고 사용하기",
+          "법조동사로 의무, 능력, 허가 표현하기",
+          "명확한 응집력 있는 구조화된 단락 쓰기",
+          "일상 프랑스어 회화의 속도와 정확성 향상"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Past Tense Mastery",
+            "zh-CN": "过去时态精通",
+            "zh-TW": "過去時態精通",
+            "fr": "Maîtrise des temps du passé",
+            "es": "Dominio de tiempos pasados",
+            "ja": "過去時制の習得",
+            "ko": "과거 시제 숙달"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Passé composé vs. imparfait: rules and contrasts",
+                "zh-CN": "复合过去时 vs. 未完成过去时：规则和对比",
+                "zh-TW": "複合過去時 vs. 未完成過去時：規則和對比",
+                "fr": "Passé composé vs. imparfait : règles et contrastes",
+                "es": "Passé composé vs. imparfait: reglas y contrastes",
+                "ja": "複合過去形 vs. 半過去形：規則と対比",
+                "ko": "복합과거 vs. 반과거: 규칙과 대비"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "When to use each tense in storytelling",
+                "zh-CN": "叙事中何时使用哪种时态",
+                "zh-TW": "敘事中何時使用哪種時態",
+                "fr": "Quand utiliser chaque temps dans un récit",
+                "es": "Cuándo usar cada tiempo en narrativas",
+                "ja": "物語でどちらの時制を使うか",
+                "ko": "서사에서 각 시제를 언제 사용하는지"
+              }
+            },
+            {
+              "title": {
+                "en": "Time markers and linking expressions",
+                "zh-CN": "时间标记和连接表达",
+                "zh-TW": "時間標記和連線表達",
+                "fr": "Marqueurs temporels et expressions de liaison",
+                "es": "Marcadores temporales y expresiones de enlace",
+                "ja": "時間マーカーと接続表現",
+                "ko": "시간 표지와 연결 표현"
+              }
+            },
+            {
+              "title": {
+                "en": "Extended oral practice with past narratives",
+                "zh-CN": "过去叙事的扩展口语练习",
+                "zh-TW": "過去敘事的擴充套件口語練習",
+                "fr": "Pratique orale étendue avec des récits au passé",
+                "es": "Práctica oral extendida con narrativas pasadas",
+                "ja": "過去の物語を使った拡張口頭練習",
+                "ko": "과거 서사를 활용한 확장 구술 연습"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "The Pronoun System",
+            "zh-CN": "代词系统",
+            "zh-TW": "代詞系統",
+            "fr": "Le système des pronoms",
+            "es": "El sistema de pronombres",
+            "ja": "代名詞システム",
+            "ko": "대명사 시스템"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Direct and indirect object pronouns",
+                "zh-CN": "直接和间接宾语代词",
+                "zh-TW": "直接和間接賓語代詞",
+                "fr": "Pronoms compléments directs et indirects",
+                "es": "Pronombres de objeto directo e indirecto",
+                "ja": "直接・間接目的語代名詞",
+                "ko": "직접·간접 목적어 대명사"
+              }
+            },
+            {
+              "title": {
+                "en": "The pronouns y and en",
+                "zh-CN": "代词 y 和 en",
+                "zh-TW": "代詞 y 和 en",
+                "fr": "Les pronoms y et en",
+                "es": "Los pronombres y, en",
+                "ja": "代名詞yとen",
+                "ko": "대명사 y와 en"
+              }
+            },
+            {
+              "title": {
+                "en": "Pronoun placement across different tenses",
+                "zh-CN": "不同时态中的代词位置",
+                "zh-TW": "不同時態中的代詞位置",
+                "fr": "Placement des pronoms selon les temps",
+                "es": "Posición de pronombres según los tiempos",
+                "ja": "時制による代名詞の位置",
+                "ko": "시제에 따른 대명사 위치"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Expanding Your Range",
+            "zh-CN": "扩展表达范围",
+            "zh-TW": "擴充套件表達範圍",
+            "fr": "Élargir son expression",
+            "es": "Ampliar la expresión",
+            "ja": "表現の幅を広げる",
+            "ko": "표현 범위 확장"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Modal verbs: pouvoir, vouloir, devoir, savoir",
+                "zh-CN": "情态动词：pouvoir、vouloir、devoir、savoir",
+                "zh-TW": "情態動詞：pouvoir、vouloir、devoir、savoir",
+                "fr": "Verbes modaux : pouvoir, vouloir, devoir, savoir",
+                "es": "Verbos modales: pouvoir, vouloir, devoir, savoir",
+                "ja": "法助動詞：pouvoir、vouloir、devoir、savoir",
+                "ko": "법조동사: pouvoir, vouloir, devoir, savoir"
+              }
+            },
+            {
+              "title": {
+                "en": "Common idiomatic expressions",
+                "zh-CN": "常见惯用表达",
+                "zh-TW": "常見慣用表達",
+                "fr": "Expressions idiomatiques courantes",
+                "es": "Expresiones idiomáticas comunes",
+                "ja": "一般的な慣用表現",
+                "ko": "일반적인 관용 표현"
+              }
+            },
+            {
+              "title": {
+                "en": "Numbers in context: percentages and quantities",
+                "zh-CN": "语境中的数字：百分比和数量",
+                "zh-TW": "語境中的數字：百分比和數量",
+                "fr": "Nombres en contexte : pourcentages et quantités",
+                "es": "Números en contexto: porcentajes y cantidades",
+                "ja": "文脈の中の数字：パーセンテージと量",
+                "ko": "맥락 속의 숫자: 백분율과 수량"
+              }
+            },
+            {
+              "title": {
+                "en": "Vocabulary expansion: work, city life, nature",
+                "zh-CN": "词汇扩展：工作、城市生活、自然",
+                "zh-TW": "詞彙擴充套件：工作、城市生活、自然",
+                "fr": "Expansion du vocabulaire : travail, vie urbaine, nature",
+                "es": "Expansión de vocabulario: trabajo, vida urbana, naturaleza",
+                "ja": "語彙拡張：仕事、都市生活、自然",
+                "ko": "어휘 확장: 직장, 도시 생활, 자연"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Fluency & B1 Readiness",
+            "zh-CN": "流利度与 B1 准备",
+            "zh-TW": "流利度與 B1 準備",
+            "fr": "Fluidité et préparation au B1",
+            "es": "Fluidez y preparación para B1",
+            "ja": "流暢さとB1準備",
+            "ko": "유창성과 B1 준비"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Listening comprehension practice",
+                "zh-CN": "听力理解练习",
+                "zh-TW": "聽力理解練習",
+                "fr": "Pratique de compréhension orale",
+                "es": "Práctica de comprensión auditiva",
+                "ja": "リスニング練習",
+                "ko": "듣기 이해 연습"
+              }
+            },
+            {
+              "title": {
+                "en": "Structured debates and discussions",
+                "zh-CN": "结构化辩论和讨论",
+                "zh-TW": "結構化辯論和討論",
+                "fr": "Débats et discussions structurés",
+                "es": "Debates y discusiones estructuradas",
+                "ja": "構造化されたディベートとディスカッション",
+                "ko": "구조화된 토론과 디스커션"
+              }
+            },
+            {
+              "title": {
+                "en": "Level assessment and B1 readiness check",
+                "zh-CN": "水平评估和 B1 准备检查",
+                "zh-TW": "水平評估和 B1 準備檢查",
+                "fr": "Évaluation de niveau et vérification de préparation au B1",
+                "es": "Evaluación de nivel y verificación de preparación para B1",
+                "ja": "レベル評価とB1準備チェック",
+                "ko": "레벨 평가와 B1 준비 확인"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "slug": "b1-intermediate",
+      "cefr": "B1",
+      "levelRange": "A2 → B1",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "B1 Intermediate",
+        "fr": "B1 Intermédiaire",
+        "zh-CN": "B1 中级班",
+        "zh-TW": "B1 中級班",
+        "es": "B1 Intermedio",
+        "ja": "B1 中級クラス",
+        "ko": "B1 중급반"
+      },
+      "tagline": {
+        "en": "Reach the citizenship threshold. Express opinions and understand complex texts.",
+        "fr": "Atteignez le seuil pour la citoyenneté. Exprimez vos opinions et comprenez des textes complexes.",
+        "zh-CN": "达到入籍申请标准，能够表达观点并理解复杂文本。",
+        "zh-TW": "達到入籍申請標準，能夠表達觀點並理解複雜文本。",
+        "es": "Alcanza el umbral de ciudadanía. Expresa opiniones y comprende textos complejos.",
+        "ja": "市民権の基準に到達。意見を述べ、複雑なテキストを理解。",
+        "ko": "시민권 기준에 도달합니다. 의견 표현과 복잡한 텍스트 이해."
+      },
+      "price": 819,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "a2-consolidation",
+      "nextCourse": "b1-consolidation",
+      "badge": "citizenship-ready",
+      "about": {
+        "en": "Reach the B1 level required for Canadian citizenship applications. This course develops your ability to express opinions, follow complex conversations, and communicate confidently in most everyday and professional situations.",
+        "zh-CN": "达到加拿大入籍申请所需的 B1 水平。本课程培养你表达观点、跟上复杂对话、在大多数日常和职业场景中自信交流的能力。",
+        "zh-TW": "達到加拿大入籍申請所需的 B1 水平。本課程培養你表達觀點、跟上覆雜對話、在大多數日常和職業場景中自信交流的能力。",
+        "fr": "Atteignez le niveau B1 requis pour les demandes de citoyenneté canadienne. Ce cours développe votre capacité à exprimer des opinions, suivre des conversations complexes et communiquer avec confiance dans la plupart des situations quotidiennes et professionnelles.",
+        "es": "Alcanza el nivel B1 requerido para solicitudes de ciudadanía canadiense. Este curso desarrolla tu capacidad para expresar opiniones, seguir conversaciones complejas y comunicarte con confianza en la mayoría de situaciones cotidianas y profesionales.",
+        "ja": "カナダ市民権申請に必要なB1レベルに到達します。意見を表現し、複雑な会話についていき、ほとんどの日常・職業場面で自信を持ってコミュニケーションする能力を育てます。",
+        "ko": "캐나다 시민권 신청에 필요한 B1 레벨에 도달합니다. 의견을 표현하고, 복잡한 대화를 따라가며, 대부분의 일상 및 직업 상황에서 자신 있게 소통하는 능력을 키웁니다."
+      },
+      "description": {
+        "en": [
+          "B1 is the benchmark for Canadian citizenship applications. This course is specifically designed to help you reach that standard — not just on paper, but in genuine communicative competence.",
+          "You will engage with authentic French content, practise expressing nuanced opinions, and develop the written and oral skills assessed in citizenship language evaluations."
+        ],
+        "zh-CN": [
+          "B1 是加拿大入籍申请的基准水平。本课程专门帮助你达到这一标准——不仅是书面上的，更是真正的交际能力。",
+          "你将接触真实的法语内容，练习表达细致的观点，发展入籍语言评估中考查的书面和口语技能。"
+        ],
+        "zh-TW": [
+          "B1 是加拿大入籍申請的基準水平。本課程專門幫助你達到這一標準——不僅是書面上的，更是真正的交際能力。",
+          "你將接觸真實的法語內容，練習表達細緻的觀點，發展入籍語言評估中考查的書面和口語技能。"
+        ],
+        "fr": [
+          "Le B1 est le seuil pour les demandes de citoyenneté canadienne. Ce cours est spécifiquement conçu pour vous aider à atteindre ce standard — pas seulement sur papier, mais en compétence communicative réelle.",
+          "Vous travaillerez avec du contenu français authentique, pratiquerez l'expression d'opinions nuancées et développerez les compétences écrites et orales évaluées dans les tests de langue pour la citoyenneté."
+        ],
+        "es": [
+          "El B1 es el umbral para solicitudes de ciudadanía canadiense. Este curso está específicamente diseñado para ayudarte a alcanzar ese estándar — no solo en papel, sino en competencia comunicativa real.",
+          "Trabajarás con contenido francés auténtico, practicarás expresar opiniones matizadas y desarrollarás las habilidades escritas y orales evaluadas en las pruebas de idioma para ciudadanía."
+        ],
+        "ja": [
+          "B1はカナダ市民権申請の基準です。このコースは、書面上だけでなく、真のコミュニケーション能力としてその基準に到達するよう特別に設計されています。",
+          "本物のフランス語コンテンツに取り組み、ニュアンスのある意見表現を練習し、市民権言語評価で評価される筆記・口頭スキルを発展させます。"
+        ],
+        "ko": [
+          "B1은 캐나다 시민권 신청의 기준입니다. 이 코스는 서류상뿐만 아니라 진정한 의사소통 능력으로 그 기준에 도달하도록 특별히 설계되었습니다.",
+          "실제 프랑스어 콘텐츠를 다루고, 뉘앙스 있는 의견 표현을 연습하며, 시민권 언어 평가에서 평가되는 필기 및 구술 기술을 발전시킵니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Express and justify opinions on a range of everyday topics",
+          "Understand the main points of complex French texts and conversations",
+          "Use the subjunctive in common and essential structures",
+          "Write clear, structured paragraphs and formal messages",
+          "Discuss news, current events, and social topics in French",
+          "Prepare for B1-level language evaluations including TEF Canada"
+        ],
+        "zh-CN": [
+          "就各种日常话题表达和论证观点",
+          "理解复杂法语文本和对话的要点",
+          "在常见和必要的结构中使用虚拟式",
+          "写出清晰、有结构的段落和正式信函",
+          "用法语讨论新闻、时事和社会话题",
+          "为 B1 级别语言评估（包括 TEF Canada）做准备"
+        ],
+        "zh-TW": [
+          "就各種日常話題表達和論證觀點",
+          "理解複雜法語文字和對話的要點",
+          "在常見和必要的結構中使用虛擬式",
+          "寫出清晰、有結構的段落和正式信函",
+          "用法語討論新聞、時事和社會話題",
+          "為 B1 級別語言評估（包括 TEF Canada）做準備"
+        ],
+        "fr": [
+          "Exprimer et justifier des opinions sur divers sujets quotidiens",
+          "Comprendre les points principaux de textes et conversations complexes en français",
+          "Utiliser le subjonctif dans les structures courantes et essentielles",
+          "Écrire des paragraphes clairs et structurés et des messages formels",
+          "Discuter de l'actualité et de sujets sociaux en français",
+          "Se préparer aux évaluations de niveau B1, y compris le TEF Canada"
+        ],
+        "es": [
+          "Expresar y justificar opiniones sobre diversos temas cotidianos",
+          "Comprender los puntos principales de textos y conversaciones complejas en francés",
+          "Usar el subjuntivo en estructuras comunes y esenciales",
+          "Escribir párrafos claros y estructurados y mensajes formales",
+          "Discutir noticias, actualidad y temas sociales en francés",
+          "Prepararse para evaluaciones de nivel B1 incluyendo TEF Canada"
+        ],
+        "ja": [
+          "様々な日常トピックについて意見を表現し正当化する",
+          "複雑なフランス語テキストや会話の要点を理解する",
+          "一般的で必須の構造で接続法を使う",
+          "明確で構造化された段落やフォーマルなメッセージを書く",
+          "フランス語でニュース、時事、社会的トピックを議論する",
+          "TEF Canadaを含むB1レベルの言語評価に備える"
+        ],
+        "ko": [
+          "다양한 일상 주제에 대해 의견을 표현하고 정당화하기",
+          "복잡한 프랑스어 텍스트와 대화의 요점 이해하기",
+          "일반적이고 필수적인 구조에서 접속법 사용하기",
+          "명확하고 구조화된 단락과 공식 메시지 쓰기",
+          "프랑스어로 뉴스, 시사, 사회적 주제 토론하기",
+          "TEF Canada를 포함한 B1 레벨 언어 평가 준비하기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "The Subjunctive & Complex Grammar",
+            "zh-CN": "虚拟式与复杂语法",
+            "zh-TW": "虛擬式與複雜語法",
+            "fr": "Le subjonctif et la grammaire complexe",
+            "es": "El subjuntivo y gramática compleja",
+            "ja": "接続法と複雑な文法",
+            "ko": "접속법과 복잡한 문법"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Introduction to the subjunctive mood",
+                "zh-CN": "虚拟式入门",
+                "zh-TW": "虛擬式入門",
+                "fr": "Introduction au mode subjonctif",
+                "es": "Introducción al modo subjuntivo",
+                "ja": "接続法の導入",
+                "ko": "접속법 소개"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Common triggers and subjunctive structures",
+                "zh-CN": "常见触发词和虚拟式结构",
+                "zh-TW": "常見觸發詞和虛擬式結構",
+                "fr": "Déclencheurs courants et structures au subjonctif",
+                "es": "Desencadenantes comunes y estructuras subjuntivas",
+                "ja": "一般的なトリガーと接続法の構造",
+                "ko": "일반적인 트리거와 접속법 구조"
+              }
+            },
+            {
+              "title": {
+                "en": "The conditional tense: present and past",
+                "zh-CN": "条件式：现在和过去",
+                "zh-TW": "條件式：現在和過去",
+                "fr": "Le conditionnel : présent et passé",
+                "es": "El condicional: presente y pasado",
+                "ja": "条件法：現在と過去",
+                "ko": "조건법: 현재와 과거"
+              }
+            },
+            {
+              "title": {
+                "en": "Expressing hypothesis, doubt, and uncertainty",
+                "zh-CN": "表达假设、怀疑和不确定性",
+                "zh-TW": "表達假設、懷疑和不確定性",
+                "fr": "Exprimer l'hypothèse, le doute et l'incertitude",
+                "es": "Expresar hipótesis, duda e incertidumbre",
+                "ja": "仮定、疑い、不確実性の表現",
+                "ko": "가정, 의심, 불확실성 표현"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Authentic Communication",
+            "zh-CN": "真实交际",
+            "zh-TW": "真實交際",
+            "fr": "Communication authentique",
+            "es": "Comunicación auténtica",
+            "ja": "本物のコミュニケーション",
+            "ko": "실제 커뮤니케이션"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Discussing news and current events in French",
+                "zh-CN": "用法语讨论新闻和时事",
+                "zh-TW": "用法語討論新聞和時事",
+                "fr": "Discuter de l'actualité en français",
+                "es": "Discutir noticias y actualidad en francés",
+                "ja": "フランス語でニュースと時事を議論する",
+                "ko": "프랑스어로 뉴스와 시사 토론하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Expressing agreement, disagreement, and nuance",
+                "zh-CN": "表达同意、不同意和细微差别",
+                "zh-TW": "表達同意、不同意和細微差別",
+                "fr": "Exprimer l'accord, le désaccord et la nuance",
+                "es": "Expresar acuerdo, desacuerdo y matices",
+                "ja": "同意、不同意、ニュアンスの表現",
+                "ko": "동의, 반대, 뉘앙스 표현하기"
+              }
+            },
+            {
+              "title": {
+                "en": "Understanding native-speed French audio",
+                "zh-CN": "理解母语速度的法语音频",
+                "zh-TW": "理解母語速度的法語音訊",
+                "fr": "Comprendre le français à vitesse native",
+                "es": "Comprender francés a velocidad nativa",
+                "ja": "ネイティブスピードのフランス語音声を理解する",
+                "ko": "원어민 속도의 프랑스어 오디오 이해하기"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Written French at B1",
+            "zh-CN": "B1 书面法语",
+            "zh-TW": "B1 書面法語",
+            "fr": "Le français écrit au niveau B1",
+            "es": "Francés escrito nivel B1",
+            "ja": "B1レベルの書面フランス語",
+            "ko": "B1 수준의 프랑스어 작문"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Formal letter and email writing",
+                "zh-CN": "正式信函和邮件写作",
+                "zh-TW": "正式信函和郵件寫作",
+                "fr": "Rédaction de lettres et courriels formels",
+                "es": "Redacción de cartas y correos formales",
+                "ja": "フォーマルな手紙とメールの書き方",
+                "ko": "공식 편지와 이메일 작성"
+              }
+            },
+            {
+              "title": {
+                "en": "Structured essay: introduction, argument, conclusion",
+                "zh-CN": "结构化文章：引言、论证、结论",
+                "zh-TW": "結構化文章：引言、論證、結論",
+                "fr": "Essai structuré : introduction, argumentation, conclusion",
+                "es": "Ensayo estructurado: introducción, argumentación, conclusión",
+                "ja": "構造化されたエッセイ：序論、論証、結論",
+                "ko": "구조화된 에세이: 서론, 논증, 결론"
+              }
+            },
+            {
+              "title": {
+                "en": "Connectors, transitions, and register",
+                "zh-CN": "连接词、过渡和语域",
+                "zh-TW": "連線詞、過渡和語域",
+                "fr": "Connecteurs, transitions et registre",
+                "es": "Conectores, transiciones y registro",
+                "ja": "接続詞、転換、レジスター",
+                "ko": "접속사, 전환, 레지스터"
+              }
+            },
+            {
+              "title": {
+                "en": "Reading comprehension with analytical response",
+                "zh-CN": "阅读理解与分析回答",
+                "zh-TW": "閱讀理解與分析回答",
+                "fr": "Compréhension écrite avec réponse analytique",
+                "es": "Comprensión lectora con respuesta analítica",
+                "ja": "分析的回答を伴う読解",
+                "ko": "분석적 응답을 동반한 독해"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Oral Expression & Exam Readiness",
+            "zh-CN": "口语表达与考试准备",
+            "zh-TW": "口語表達與考試準備",
+            "fr": "Expression orale et préparation à l'examen",
+            "es": "Expresión oral y preparación para examen",
+            "ja": "口頭表現と試験準備",
+            "ko": "구술 표현과 시험 준비"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Extended oral presentations",
+                "zh-CN": "扩展口头陈述",
+                "zh-TW": "擴充套件口頭陳述",
+                "fr": "Présentations orales étendues",
+                "es": "Presentaciones orales extendidas",
+                "ja": "拡張口頭プレゼンテーション",
+                "ko": "확장 구술 프레젠테이션"
+              }
+            },
+            {
+              "title": {
+                "en": "Spontaneous discussion practice",
+                "zh-CN": "即兴讨论练习",
+                "zh-TW": "即興討論練習",
+                "fr": "Pratique de discussion spontanée",
+                "es": "Práctica de discusión espontánea",
+                "ja": "即興ディスカッション練習",
+                "ko": "즉흥 토론 연습"
+              }
+            },
+            {
+              "title": {
+                "en": "B1 benchmark assessment and feedback",
+                "zh-CN": "B1 基准评估和反馈",
+                "zh-TW": "B1 基準評估和反饋",
+                "fr": "Évaluation B1 et retour d'information",
+                "es": "Evaluación B1 y retroalimentación",
+                "ja": "B1基準評価とフィードバック",
+                "ko": "B1 기준 평가와 피드백"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "slug": "b1-consolidation",
+      "cefr": "B1+",
+      "levelRange": "B1 Consolidation",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "B1 Consolidation",
+        "fr": "B1 Consolidation",
+        "zh-CN": "B1 强化班",
+        "zh-TW": "B1 強化班",
+        "es": "B1 Consolidación",
+        "ja": "B1 強化クラス",
+        "ko": "B1 강화반"
+      },
+      "tagline": {
+        "en": "Deepen your B1 skills. Build confidence before advancing to B2.",
+        "fr": "Approfondissez vos compétences B1. Gagnez en confiance avant de passer au B2.",
+        "zh-CN": "深化B1技能，在进入B2之前建立充分的学习信心。",
+        "zh-TW": "深化B1技能，在進入B2之前建立充分的學習信心。",
+        "es": "Profundiza tus habilidades B1. Gana confianza antes de avanzar al B2.",
+        "ja": "B1スキルを深める。B2に進む前に自信をつける。",
+        "ko": "B1 실력을 심화합니다. B2로 나아가기 전 자신감을 키웁니다."
+      },
+      "price": 819,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "b1-intermediate",
+      "nextCourse": "b2-advanced",
+      "badge": null,
+      "about": {
+        "en": "Deepen your B1 French and build the confidence to advance to B2. This course refines grammar accuracy, expands vocabulary range, and develops natural, fluid expression.",
+        "zh-CN": "深化你的 B1 法语水平，建立进入 B2 的信心。本课程提高语法准确性，扩展词汇范围，培养自然流畅的表达。",
+        "zh-TW": "深化你的 B1 法語水平，建立進入 B2 的信心。本課程提高語法準確性，擴充套件詞彙範圍，培養自然流暢的表達。",
+        "fr": "Approfondissez votre français B1 et développez la confiance pour passer au B2. Ce cours affine la précision grammaticale, élargit le vocabulaire et développe une expression naturelle et fluide.",
+        "es": "Profundiza tu francés B1 y desarrolla la confianza para avanzar al B2. Este curso refina la precisión gramatical, amplía el vocabulario y desarrolla una expresión natural y fluida.",
+        "ja": "B1フランス語を深め、B2に進む自信を築きます。文法の正確性を磨き、語彙の幅を広げ、自然で流暢な表現を発展させます。",
+        "ko": "B1 프랑스어를 심화하고 B2로 나아갈 자신감을 구축합니다. 문법 정확성을 다듬고, 어휘 범위를 넓히며, 자연스럽고 유창한 표현을 발전시킵니다."
+      },
+      "description": {
+        "en": [
+          "Reaching B1 is a milestone — but many students feel uncertain and inconsistent at that level. This course is designed to eliminate those gaps and make your B1 French feel solid and natural.",
+          "You will develop greater nuance in expression, stronger listening comprehension, and the accuracy needed to perform consistently at B2 level."
+        ],
+        "zh-CN": [
+          "达到 B1 是一个里程碑——但许多学生在这个水平感到不确定和不稳定。本课程旨在消除这些差距，让你的 B1 法语变得扎实自然。",
+          "你将发展更细致的表达能力、更强的听力理解力，以及在 B2 水平稳定发挥所需的准确性。"
+        ],
+        "zh-TW": [
+          "達到 B1 是一個里程碑——但許多學生在這個水平感到不確定和不穩定。本課程旨在消除這些差距，讓你的 B1 法語變得紮實自然。",
+          "你將發展更細緻的表達能力、更強的聽力理解力，以及在 B2 水平穩定發揮所需的準確性。"
+        ],
+        "fr": [
+          "Atteindre le B1 est une étape importante — mais beaucoup d'étudiants se sentent incertains et inconstants à ce niveau. Ce cours est conçu pour éliminer ces lacunes et rendre votre français B1 solide et naturel.",
+          "Vous développerez une plus grande nuance dans l'expression, une meilleure compréhension orale et la précision nécessaire pour performer de manière constante au niveau B2."
+        ],
+        "es": [
+          "Alcanzar el B1 es un hito — pero muchos estudiantes se sienten inseguros e inconsistentes en ese nivel. Este curso está diseñado para eliminar esas brechas y hacer que tu francés B1 sea sólido y natural.",
+          "Desarrollarás mayor matiz en la expresión, mejor comprensión auditiva y la precisión necesaria para rendir consistentemente a nivel B2."
+        ],
+        "ja": [
+          "B1到達は重要なマイルストーンですが、多くの学生がそのレベルで不安定さを感じます。このコースはそのギャップを解消し、B1フランス語を確実で自然なものにするよう設計されています。",
+          "表現のニュアンス、リスニング力、B2レベルで安定したパフォーマンスに必要な正確性を発展させます。"
+        ],
+        "ko": [
+          "B1 도달은 중요한 이정표이지만, 많은 학생이 그 레벨에서 불안정함을 느낍니다. 이 코스는 그 격차를 해소하고 B1 프랑스어를 탄탄하고 자연스럽게 만들도록 설계되었습니다.",
+          "표현의 뉘앙스, 듣기 이해력, B2 레벨에서 일관된 성과를 내는 데 필요한 정확성을 발전시킵니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Use complex tenses with consistency and accuracy",
+          "Understand authentic French media: podcasts, news, and films",
+          "Express subtle nuances: doubt, regret, wishes, and conditions",
+          "Expand vocabulary in professional and academic contexts",
+          "Write coherent, persuasive texts of 200–300 words",
+          "Develop natural conversational rhythm and confidence"
+        ],
+        "zh-CN": [
+          "一致且准确地使用复杂时态",
+          "理解真实法语媒体：播客、新闻和电影",
+          "表达细微差别：怀疑、遗憾、愿望和条件",
+          "在职业和学术语境中扩展词汇",
+          "写出 200-300 字的连贯、有说服力的文本",
+          "培养自然的对话节奏和信心"
+        ],
+        "zh-TW": [
+          "一致且準確地使用複雜時態",
+          "理解真實法語媒體：播客、新聞和電影",
+          "表達細微差別：懷疑、遺憾、願望和條件",
+          "在職業和學術語境中擴充套件詞彙",
+          "寫出 200-300 字的連貫、有說服力的文字",
+          "培養自然的對話節奏和信心"
+        ],
+        "fr": [
+          "Utiliser les temps complexes avec constance et précision",
+          "Comprendre les médias français authentiques : podcasts, actualités et films",
+          "Exprimer des nuances subtiles : doute, regret, souhaits et conditions",
+          "Élargir le vocabulaire dans des contextes professionnels et académiques",
+          "Écrire des textes cohérents et persuasifs de 200 à 300 mots",
+          "Développer un rythme conversationnel naturel et de la confiance"
+        ],
+        "es": [
+          "Usar tiempos complejos con consistencia y precisión",
+          "Comprender medios franceses auténticos: podcasts, noticias y películas",
+          "Expresar matices sutiles: duda, arrepentimiento, deseos y condiciones",
+          "Ampliar vocabulario en contextos profesionales y académicos",
+          "Escribir textos coherentes y persuasivos de 200-300 palabras",
+          "Desarrollar un ritmo conversacional natural y confianza"
+        ],
+        "ja": [
+          "複雑な時制を一貫して正確に使う",
+          "本物のフランス語メディアを理解する：ポッドキャスト、ニュース、映画",
+          "微妙なニュアンスを表現する：疑い、後悔、願望、条件",
+          "職業的・学術的文脈で語彙を拡張する",
+          "200〜300語の一貫した説得力のあるテキストを書く",
+          "自然な会話のリズムと自信を育てる"
+        ],
+        "ko": [
+          "복잡한 시제를 일관되고 정확하게 사용하기",
+          "실제 프랑스어 미디어 이해하기: 팟캐스트, 뉴스, 영화",
+          "미묘한 뉘앙스 표현하기: 의심, 후회, 소망, 조건",
+          "직업적·학술적 맥락에서 어휘 확장하기",
+          "200~300단어의 일관되고 설득력 있는 텍스트 쓰기",
+          "자연스러운 대화 리듬과 자신감 키우기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Mastering Complex Tenses",
+            "zh-CN": "掌握复杂时态",
+            "zh-TW": "掌握複雜時態",
+            "fr": "Maîtrise des temps complexes",
+            "es": "Dominio de tiempos complejos",
+            "ja": "複雑な時制の習得",
+            "ko": "복잡한 시제 숙달"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "The pluperfect and future perfect tenses",
+                "zh-CN": "愈过去时和先将来时",
+                "zh-TW": "愈過去時和先將來時",
+                "fr": "Le plus-que-parfait et le futur antérieur",
+                "es": "El pluscuamperfecto y el futuro perfecto",
+                "ja": "大過去形と前未来形",
+                "ko": "대과거와 전미래"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Conditional perfect: expressing regret and hypothesis",
+                "zh-CN": "条件式过去时：表达遗憾和假设",
+                "zh-TW": "條件式過去時：表達遺憾和假設",
+                "fr": "Conditionnel passé : exprimer le regret et l'hypothèse",
+                "es": "Condicional pasado: expresar arrepentimiento e hipótesis",
+                "ja": "条件法過去：後悔と仮定の表現",
+                "ko": "조건법 과거: 후회와 가정 표현"
+              }
+            },
+            {
+              "title": {
+                "en": "Sequence of tenses in complex sentences",
+                "zh-CN": "复杂句中的时态配合",
+                "zh-TW": "複雜句中的時態配合",
+                "fr": "Concordance des temps dans les phrases complexes",
+                "es": "Concordancia de tiempos en oraciones complejas",
+                "ja": "複文における時制の一致",
+                "ko": "복문에서의 시제 일치"
+              }
+            },
+            {
+              "title": {
+                "en": "Written and oral drills for accuracy",
+                "zh-CN": "书面和口语准确性训练",
+                "zh-TW": "書面和口語準確性訓練",
+                "fr": "Exercices écrits et oraux pour la précision",
+                "es": "Ejercicios escritos y orales para precisión",
+                "ja": "正確性のための筆記・口頭ドリル",
+                "ko": "정확성을 위한 필기·구술 드릴"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Authentic French Input",
+            "zh-CN": "真实法语输入",
+            "zh-TW": "真實法語輸入",
+            "fr": "Input français authentique",
+            "es": "Input francés auténtico",
+            "ja": "本物のフランス語インプット",
+            "ko": "실제 프랑스어 인풋"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "French media: news broadcasts and podcasts",
+                "zh-CN": "法语媒体：新闻广播和播客",
+                "zh-TW": "法語媒體：新聞廣播和播客",
+                "fr": "Médias français : journaux télévisés et podcasts",
+                "es": "Medios franceses: noticieros y podcasts",
+                "ja": "フランス語メディア：ニュース放送とポッドキャスト",
+                "ko": "프랑스어 미디어: 뉴스 방송과 팟캐스트"
+              }
+            },
+            {
+              "title": {
+                "en": "Cinema and literature extracts",
+                "zh-CN": "电影和文学节选",
+                "zh-TW": "電影和文學節選",
+                "fr": "Extraits de cinéma et de littérature",
+                "es": "Extractos de cine y literatura",
+                "ja": "映画と文学の抜粋",
+                "ko": "영화와 문학 발췌"
+              }
+            },
+            {
+              "title": {
+                "en": "Vocabulary-building from authentic texts",
+                "zh-CN": "从真实文本中扩展词汇",
+                "zh-TW": "從真實文字中擴充套件詞彙",
+                "fr": "Enrichissement du vocabulaire à partir de textes authentiques",
+                "es": "Enriquecimiento de vocabulario desde textos auténticos",
+                "ja": "本物のテキストからの語彙構築",
+                "ko": "실제 텍스트에서 어휘 구축"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Persuasive & Professional Language",
+            "zh-CN": "说服性与职业语言",
+            "zh-TW": "說服性與職業語言",
+            "fr": "Langage persuasif et professionnel",
+            "es": "Lenguaje persuasivo y profesional",
+            "ja": "説得力のある・職業的な言語",
+            "ko": "설득력 있는·직업적 언어"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Argumentation techniques in French",
+                "zh-CN": "法语论证技巧",
+                "zh-TW": "法語論證技巧",
+                "fr": "Techniques d'argumentation en français",
+                "es": "Técnicas de argumentación en francés",
+                "ja": "フランス語での論証テクニック",
+                "ko": "프랑스어 논증 기법"
+              }
+            },
+            {
+              "title": {
+                "en": "Professional vocabulary: workplace and formal settings",
+                "zh-CN": "职业词汇：工作场所和正式场合",
+                "zh-TW": "職業詞彙：工作場所和正式場合",
+                "fr": "Vocabulaire professionnel : milieu de travail et contextes formels",
+                "es": "Vocabulario profesional: lugar de trabajo y contextos formales",
+                "ja": "職業語彙：職場とフォーマルな場面",
+                "ko": "직업 어휘: 직장과 공식적 상황"
+              }
+            },
+            {
+              "title": {
+                "en": "Relative pronouns and complex sentence structures",
+                "zh-CN": "关系代词和复杂句结构",
+                "zh-TW": "關係代詞和複雜句結構",
+                "fr": "Pronoms relatifs et structures de phrases complexes",
+                "es": "Pronombres relativos y estructuras de oraciones complejas",
+                "ja": "関係代名詞と複雑な文構造",
+                "ko": "관계대명사와 복잡한 문장 구조"
+              }
+            },
+            {
+              "title": {
+                "en": "Writing practice: essays and formal correspondence",
+                "zh-CN": "写作练习：文章和正式信函",
+                "zh-TW": "寫作練習：文章和正式信函",
+                "fr": "Pratique d'écriture : essais et correspondance formelle",
+                "es": "Práctica de escritura: ensayos y correspondencia formal",
+                "ja": "ライティング練習：エッセイとフォーマルな書簡",
+                "ko": "작문 연습: 에세이와 공식 서신"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Oral Fluency Development",
+            "zh-CN": "口语流利度发展",
+            "zh-TW": "口語流利度發展",
+            "fr": "Développement de la fluidité orale",
+            "es": "Desarrollo de fluidez oral",
+            "ja": "口頭流暢さの発展",
+            "ko": "구술 유창성 발전"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Role plays and extended discussions",
+                "zh-CN": "角色扮演和扩展讨论",
+                "zh-TW": "角色扮演和擴充套件討論",
+                "fr": "Jeux de rôle et discussions étendues",
+                "es": "Juegos de rol y discusiones extendidas",
+                "ja": "ロールプレイと拡張ディスカッション",
+                "ko": "역할극과 확장 토론"
+              }
+            },
+            {
+              "title": {
+                "en": "Pronunciation refinement and intonation",
+                "zh-CN": "发音精炼和语调",
+                "zh-TW": "發音精煉和語調",
+                "fr": "Affinement de la prononciation et de l'intonation",
+                "es": "Refinamiento de pronunciación y entonación",
+                "ja": "発音の洗練とイントネーション",
+                "ko": "발음 다듬기와 억양"
+              }
+            },
+            {
+              "title": {
+                "en": "B2 readiness assessment",
+                "zh-CN": "B2 准备评估",
+                "zh-TW": "B2 準備評估",
+                "fr": "Évaluation de préparation au B2",
+                "es": "Evaluación de preparación para B2",
+                "ja": "B2準備評価",
+                "ko": "B2 준비 평가"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "slug": "b2-advanced",
+      "cefr": "B2",
+      "levelRange": "B1 → B2",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "B2 Advanced",
+        "fr": "B2 Avancé",
+        "zh-CN": "B2 进阶班",
+        "zh-TW": "B2 進階班",
+        "es": "B2 Avanzado",
+        "ja": "B2 上級クラス",
+        "ko": "B2 고급반"
+      },
+      "tagline": {
+        "en": "Target immigration scores. Fluent, confident French for Express Entry.",
+        "fr": "Visez les scores d'immigration. Français fluide et confiant pour Express Entry.",
+        "zh-CN": "冲击移民高分，为Express Entry申请达到流利自信的法语水平。",
+        "zh-TW": "衝擊移民高分，為Express Entry申請達到流利自信的法語水平。",
+        "es": "Apunta a puntuaciones de inmigración. Francés fluido y seguro para Express Entry.",
+        "ja": "移民スコアを目指す。Express Entry向けの流暢で自信あるフランス語。",
+        "ko": "이민 점수를 목표로 합니다. Express Entry를 위한 유창한 프랑스어."
+      },
+      "price": 869,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "b1-consolidation",
+      "nextCourse": "tef-exam-prep",
+      "badge": "immigration-ready",
+      "about": {
+        "en": "Achieve the B2 fluency required for strong immigration scores. This course develops the advanced grammar, extended vocabulary, and natural expression needed for Express Entry and Provincial Nominee Programs.",
+        "zh-CN": "达到移民高分所需的 B2 流利度。本课程培养 Express Entry 和省提名计划所需的高级语法、扩展词汇和自然表达。",
+        "zh-TW": "達到移民高分所需的 B2 流利度。本課程培養 Express Entry 和省提名計劃所需的高階語法、擴充套件詞彙和自然表達。",
+        "fr": "Atteignez la fluidité B2 requise pour obtenir de bons scores d'immigration. Ce cours développe la grammaire avancée, le vocabulaire étendu et l'expression naturelle nécessaires pour Entrée express et les Programmes des candidats des provinces.",
+        "es": "Alcanza la fluidez B2 requerida para buenos puntajes de inmigración. Este curso desarrolla gramática avanzada, vocabulario extenso y expresión natural necesarios para Entrada Exprés y Programas de Nominación Provincial.",
+        "ja": "移民の高スコアに必要なB2の流暢さを達成します。エクスプレスエントリーと州推薦プログラムに必要な上級文法、拡張語彙、自然な表現を発展させます。",
+        "ko": "이민 고득점에 필요한 B2 유창성을 달성합니다. 익스프레스 엔트리와 주정부 추천 프로그램에 필요한 고급 문법, 확장 어휘, 자연스러운 표현을 발전시킵니다."
+      },
+      "description": {
+        "en": [
+          "B2 is the level at which French becomes a genuine asset in your Canadian immigration application. At this level, you can communicate spontaneously, argue a position clearly, and understand complex written and spoken French.",
+          "This course prepares you for the demands of advanced French in professional, academic, and social contexts — with a strong connection to the competencies assessed by TEF Canada."
+        ],
+        "zh-CN": [
+          "B2 是法语成为你加拿大移民申请真正优势的水平。在这个水平，你可以自发交流、清晰论证立场、理解复杂的书面和口语法语。",
+          "本课程为你在职业、学术和社交场景中应对高级法语的需求做准备——与 TEF Canada 评估的能力紧密相关。"
+        ],
+        "zh-TW": [
+          "B2 是法語成為你加拿大移民申請真正優勢的水平。在這個水平，你可以自發交流、清晰論證立場、理解複雜的書面和口語法語。",
+          "本課程為你在職業、學術和社交場景中應對高階法語的需求做準備——與 TEF Canada 評估的能力緊密相關。"
+        ],
+        "fr": [
+          "Le B2 est le niveau auquel le français devient un véritable atout dans votre demande d'immigration canadienne. À ce niveau, vous pouvez communiquer spontanément, argumenter clairement et comprendre le français écrit et oral complexe.",
+          "Ce cours vous prépare aux exigences du français avancé dans des contextes professionnels, académiques et sociaux — avec un lien étroit avec les compétences évaluées par le TEF Canada."
+        ],
+        "es": [
+          "El B2 es el nivel en el que el francés se convierte en un verdadero activo en tu solicitud de inmigración canadiense. A este nivel, puedes comunicarte espontáneamente, argumentar una posición claramente y comprender francés escrito y oral complejo.",
+          "Este curso te prepara para las exigencias del francés avanzado en contextos profesionales, académicos y sociales — con una fuerte conexión con las competencias evaluadas por TEF Canada."
+        ],
+        "ja": [
+          "B2はフランス語がカナダ移民申請の真の資産となるレベルです。このレベルでは、自発的にコミュニケーションし、立場を明確に論じ、複雑な書面・口頭フランス語を理解できます。",
+          "このコースは、職業的、学術的、社交的文脈での上級フランス語の要求に備えます — TEF Canadaで評価される能力と密接に関連しています。"
+        ],
+        "ko": [
+          "B2는 프랑스어가 캐나다 이민 신청에서 진정한 자산이 되는 레벨입니다. 이 레벨에서는 자발적으로 소통하고, 입장을 명확히 논증하며, 복잡한 서면·구술 프랑스어를 이해할 수 있습니다.",
+          "이 코스는 직업적, 학술적, 사교적 맥락에서 고급 프랑스어의 요구에 대비합니다 — TEF Canada에서 평가되는 역량과 밀접하게 연결됩니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Communicate spontaneously and fluently on complex topics",
+          "Understand extended speech even when it is not clearly structured",
+          "Use a wide vocabulary range with precision and flexibility",
+          "Produce clear, detailed written texts on a wide range of subjects",
+          "Understand and discuss abstract ideas and cultural references",
+          "Achieve immigration-level French scores on TEF Canada"
+        ],
+        "zh-CN": [
+          "就复杂话题自发流利地交流",
+          "理解即使结构不清晰的长篇演讲",
+          "精确灵活地使用广泛的词汇",
+          "就广泛的主题撰写清晰、详细的书面文本",
+          "理解和讨论抽象概念和文化引用",
+          "在 TEF Canada 中达到移民级别的法语分数"
+        ],
+        "zh-TW": [
+          "就複雜話題自發流利地交流",
+          "理解即使結構不清晰的長篇演講",
+          "精確靈活地使用廣泛的詞彙",
+          "就廣泛的主題撰寫清晰、詳細的書面文字",
+          "理解和討論抽象概念和文化引用",
+          "在 TEF Canada 中達到移民級別的法語分數"
+        ],
+        "fr": [
+          "Communiquer spontanément et couramment sur des sujets complexes",
+          "Comprendre un discours étendu même lorsqu'il n'est pas clairement structuré",
+          "Utiliser un vocabulaire étendu avec précision et flexibilité",
+          "Produire des textes écrits clairs et détaillés sur un large éventail de sujets",
+          "Comprendre et discuter d'idées abstraites et de références culturelles",
+          "Atteindre des scores de français de niveau immigration au TEF Canada"
+        ],
+        "es": [
+          "Comunicarse espontánea y fluidamente sobre temas complejos",
+          "Comprender discursos extensos incluso cuando no están claramente estructurados",
+          "Usar un vocabulario amplio con precisión y flexibilidad",
+          "Producir textos escritos claros y detallados sobre una amplia gama de temas",
+          "Comprender y discutir ideas abstractas y referencias culturales",
+          "Alcanzar puntajes de francés de nivel inmigración en TEF Canada"
+        ],
+        "ja": [
+          "複雑なトピックについて自発的かつ流暢にコミュニケーションする",
+          "明確に構造化されていない長い話も理解する",
+          "幅広い語彙を正確かつ柔軟に使う",
+          "幅広いテーマについて明確で詳細な文章を書く",
+          "抽象的なアイデアや文化的な言及を理解し議論する",
+          "TEF Canadaで移民レベルのフランス語スコアを達成する"
+        ],
+        "ko": [
+          "복잡한 주제에 대해 자발적이고 유창하게 소통하기",
+          "명확하게 구조화되지 않은 긴 연설도 이해하기",
+          "넓은 어휘를 정확하고 유연하게 사용하기",
+          "다양한 주제에 대해 명확하고 상세한 글 쓰기",
+          "추상적 아이디어와 문화적 참조를 이해하고 토론하기",
+          "TEF Canada에서 이민 레벨의 프랑스어 점수 달성하기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Advanced Grammar & Syntax",
+            "zh-CN": "高级语法与句法",
+            "zh-TW": "高階語法與句法",
+            "fr": "Grammaire et syntaxe avancées",
+            "es": "Gramática y sintaxis avanzadas",
+            "ja": "上級文法と構文",
+            "ko": "고급 문법과 구문"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "The passive voice and impersonal constructions",
+                "zh-CN": "被动语态和无人称结构",
+                "zh-TW": "被動語態和無人稱結構",
+                "fr": "La voix passive et les constructions impersonnelles",
+                "es": "La voz pasiva y construcciones impersonales",
+                "ja": "受動態と非人称構文",
+                "ko": "수동태와 비인칭 구문"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Nominalization and abstract language",
+                "zh-CN": "名词化和抽象语言",
+                "zh-TW": "名詞化和抽象語言",
+                "fr": "Nominalisation et langage abstrait",
+                "es": "Nominalización y lenguaje abstracto",
+                "ja": "名詞化と抽象的な言語",
+                "ko": "명사화와 추상적 언어"
+              }
+            },
+            {
+              "title": {
+                "en": "Discourse markers and cohesive devices",
+                "zh-CN": "语篇标记和衔接手段",
+                "zh-TW": "語篇標記和銜接手段",
+                "fr": "Marqueurs de discours et dispositifs de cohésion",
+                "es": "Marcadores de discurso y dispositivos de cohesión",
+                "ja": "談話マーカーと結束装置",
+                "ko": "담화 표지와 응집 장치"
+              }
+            },
+            {
+              "title": {
+                "en": "Stylistic variation: formal, informal, written, spoken",
+                "zh-CN": "风格变化：正式、非正式、书面、口语",
+                "zh-TW": "風格變化：正式、非正式、書面、口語",
+                "fr": "Variation stylistique : formel, informel, écrit, oral",
+                "es": "Variación estilística: formal, informal, escrito, oral",
+                "ja": "文体の変化：フォーマル、インフォーマル、書面、口頭",
+                "ko": "문체 변화: 격식체, 비격식체, 서면, 구술"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Complex Listening & Reading",
+            "zh-CN": "复杂听力与阅读",
+            "zh-TW": "複雜聽力與閱讀",
+            "fr": "Compréhension complexe",
+            "es": "Comprensión compleja",
+            "ja": "複雑なリスニングとリーディング",
+            "ko": "복잡한 듣기와 읽기"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Authentic extended listening: conferences and debates",
+                "zh-CN": "真实扩展听力：会议和辩论",
+                "zh-TW": "真實擴充套件聽力：會議和辯論",
+                "fr": "Écoute authentique étendue : conférences et débats",
+                "es": "Escucha auténtica extendida: conferencias y debates",
+                "ja": "本物の拡張リスニング：会議とディベート",
+                "ko": "실제 확장 듣기: 회의와 토론"
+              }
+            },
+            {
+              "title": {
+                "en": "Close reading of complex texts: analysis and inference",
+                "zh-CN": "复杂文本精读：分析和推理",
+                "zh-TW": "複雜文字精讀：分析和推理",
+                "fr": "Lecture approfondie de textes complexes : analyse et inférence",
+                "es": "Lectura profunda de textos complejos: análisis e inferencia",
+                "ja": "複雑なテキストの精読：分析と推論",
+                "ko": "복잡한 텍스트 정독: 분석과 추론"
+              }
+            },
+            {
+              "title": {
+                "en": "Vocabulary in context: collocations and fixed expressions",
+                "zh-CN": "语境中的词汇：搭配和固定表达",
+                "zh-TW": "語境中的詞彙：搭配和固定表達",
+                "fr": "Vocabulaire en contexte : collocations et expressions figées",
+                "es": "Vocabulario en contexto: colocaciones y expresiones fijas",
+                "ja": "文脈の中の語彙：コロケーションと固定表現",
+                "ko": "맥락 속 어휘: 연어와 고정 표현"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Advanced Writing",
+            "zh-CN": "高级写作",
+            "zh-TW": "高階寫作",
+            "fr": "Écriture avancée",
+            "es": "Escritura avanzada",
+            "ja": "上級ライティング",
+            "ko": "고급 작문"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Argumentative writing at B2 level",
+                "zh-CN": "B2 级别议论文写作",
+                "zh-TW": "B2 級別議論文寫作",
+                "fr": "Écriture argumentative au niveau B2",
+                "es": "Escritura argumentativa nivel B2",
+                "ja": "B2レベルの議論文ライティング",
+                "ko": "B2 레벨 논증문 작성"
+              }
+            },
+            {
+              "title": {
+                "en": "Synthesis from multiple sources",
+                "zh-CN": "多来源综合写作",
+                "zh-TW": "多來源綜合寫作",
+                "fr": "Synthèse à partir de sources multiples",
+                "es": "Síntesis de múltiples fuentes",
+                "ja": "複数ソースからの統合",
+                "ko": "다중 출처 종합"
+              }
+            },
+            {
+              "title": {
+                "en": "Stylistic correction and self-editing",
+                "zh-CN": "风格修正和自我编辑",
+                "zh-TW": "風格修正和自我編輯",
+                "fr": "Correction stylistique et auto-révision",
+                "es": "Corrección estilística y autoedición",
+                "ja": "文体の修正と自己編集",
+                "ko": "문체 수정과 자기 편집"
+              }
+            },
+            {
+              "title": {
+                "en": "Formal and semi-formal register",
+                "zh-CN": "正式和半正式语域",
+                "zh-TW": "正式和半正式語域",
+                "fr": "Registre formel et semi-formel",
+                "es": "Registro formal y semiformal",
+                "ja": "フォーマルとセミフォーマルなレジスター",
+                "ko": "격식체와 준격식체 레지스터"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Oral Mastery",
+            "zh-CN": "口语精通",
+            "zh-TW": "口語精通",
+            "fr": "Maîtrise orale",
+            "es": "Dominio oral",
+            "ja": "口頭の習得",
+            "ko": "구술 숙달"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Complex oral presentations with Q&A",
+                "zh-CN": "带问答的复杂口头陈述",
+                "zh-TW": "帶問答的複雜口頭陳述",
+                "fr": "Présentations orales complexes avec questions-réponses",
+                "es": "Presentaciones orales complejas con preguntas y respuestas",
+                "ja": "Q&A付きの複雑な口頭プレゼンテーション",
+                "ko": "Q&A가 포함된 복잡한 구술 프레젠테이션"
+              }
+            },
+            {
+              "title": {
+                "en": "Debate and spontaneous discussion",
+                "zh-CN": "辩论和即兴讨论",
+                "zh-TW": "辯論和即興討論",
+                "fr": "Débat et discussion spontanée",
+                "es": "Debate y discusión espontánea",
+                "ja": "ディベートと即興ディスカッション",
+                "ko": "토론과 즉흥 디스커션"
+              }
+            },
+            {
+              "title": {
+                "en": "Final assessment with detailed feedback",
+                "zh-CN": "期末评估和详细反馈",
+                "zh-TW": "期末評估和詳細反饋",
+                "fr": "Évaluation finale avec retour détaillé",
+                "es": "Evaluación final con retroalimentación detallada",
+                "ja": "詳細なフィードバック付き最終評価",
+                "ko": "상세한 피드백이 포함된 최종 평가"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "slug": "tef-exam-prep",
+      "cefr": "B1–B2",
+      "levelRange": "Exam Skills",
+      "image": "https://upload.wikimedia.org/wikipedia/en/c/c3/Flag_of_France.svg",
+      "name": {
+        "en": "TEF Canada Exam Prep",
+        "fr": "Préparation à l'examen TEF Canada",
+        "zh-CN": "TEF Canada 考前冲刺班",
+        "zh-TW": "TEF Canada 考前衝刺班",
+        "es": "Preparación al examen TEF Canada",
+        "ja": "TEF Canada 試験対策クラス",
+        "ko": "TEF Canada 시험 대비반"
+      },
+      "tagline": {
+        "en": "Master the 4 TEF components at Canada's official exam centre. Taught by insiders.",
+        "fr": "Maîtrisez les 4 composantes du TEF dans le centre d'examen officiel du Canada.",
+        "zh-CN": "在官方TEF考点备考，专攻4个分项，内部教师指导，通过率更高。",
+        "zh-TW": "在官方TEF考點備考，專攻4個分項，內部教師指導，通過率更高。",
+        "es": "Domina los 4 componentes del TEF en el centro de examen oficial de Canadá.",
+        "ja": "カナダ公式試験センターでTEFの4つのコンポーネントをマスター。",
+        "ko": "캐나다 공식 시험 센터에서 TEF 4개 영역을 완벽 준비합니다."
+      },
+      "price": 1039,
+      "currency": "CAD",
+      "hours": 28,
+      "subject": "French Language / TEF Canada",
+      "updatedAt": "2026",
+      "certificate": "Certificate of Completion",
+      "paces": {
+        "regular": {
+          "weeks": 7,
+          "sessionsPerWeek": 2,
+          "hoursPerSession": 2
+        },
+        "accelerated": {
+          "weeks": 4,
+          "sessionsPerWeek": 3,
+          "hoursPerSession": 2.5
+        },
+        "intensive": {
+          "weeks": 2,
+          "sessionsPerWeek": 5,
+          "hoursPerSession": 2.8
+        }
+      },
+      "maxStudents": 8,
+      "prerequisites": "b1-intermediate",
+      "nextCourse": null,
+      "badge": "official-centre",
+      "about": {
+        "en": "Prepare for all 4 components of TEF Canada at Canada's official exam centre. Our instructors know the exam format inside and out — giving you a genuine advantage on test day.",
+        "zh-CN": "在加拿大官方考场备考 TEF Canada 四个分项。由包括在职考官在内的专业教师授课，针对考试技巧和策略进行强化训练。",
+        "zh-TW": "在加拿大官方考場備考 TEF Canada 四個分項。由包括在職考官在內的專業教師授課，針對考試技巧和策略進行強化訓練。",
+        "fr": "Maîtrisez les 4 composantes du TEF Canada dans un centre d'examen officiel. Enseigné par des professionnels, dont des examinateurs en activité, avec un entraînement intensif aux techniques et stratégies d'examen.",
+        "es": "Domina las 4 componentes del TEF Canada en el centro de examen oficial de Canadá. Impartido por profesionales incluyendo examinadores en activo, con entrenamiento intensivo en técnicas y estrategias de examen.",
+        "ja": "カナダの公式試験センターでTEF Canadaの4科目をマスターします。現役試験官を含むプロの講師が、試験テクニックと戦略の集中トレーニングを行います。",
+        "ko": "캐나다 공식 시험 센터에서 TEF Canada 4과목을 마스터합니다. 현직 시험관을 포함한 전문 강사가 시험 기법과 전략에 대한 집중 훈련을 진행합니다."
+      },
+      "description": {
+        "en": [
+          "TEF Canada has four components: Oral Comprehension (CO), Written Comprehension (CE), Oral Expression (EO), and Written Expression (EE). Each has a specific format, scoring rubric, and strategy — and all four are covered in detail in this course.",
+          "As an IRCC-recognized official TEF exam centre, Wales College has direct insight into the examination process. You will practise with authentic exam-style exercises, receive targeted feedback, and develop the strategies that maximize your CLB score for Express Entry and Provincial Nominee Programs."
+        ],
+        "zh-CN": [
+          "本课程专为准备参加 TEF Canada 考试的学生设计。我们在官方考场内进行培训，让你在最熟悉的环境中备考。",
+          "课程涵盖全部四个考试分项——听力理解、阅读理解、口语表达和书面表达——由了解考试内部要求的专业教师授课。"
+        ],
+        "zh-TW": [
+          "本課程專為準備參加 TEF Canada 考試的學生設計。我們在官方考場內進行培訓，讓你在最熟悉的環境中備考。",
+          "課程涵蓋全部四個考試分項——聽力理解、閱讀理解、口語表達和書面表達——由瞭解考試內部要求的專業教師授課。"
+        ],
+        "fr": [
+          "Ce cours est spécialement conçu pour les étudiants qui se préparent à l'examen TEF Canada. Nous dispensons la formation dans le centre d'examen officiel, vous permettant de vous préparer dans l'environnement le plus familier.",
+          "Le cours couvre les quatre composantes de l'examen — compréhension orale, compréhension écrite, expression orale et expression écrite — enseigné par des professionnels qui connaissent les exigences internes de l'examen."
+        ],
+        "es": [
+          "Este curso está especialmente diseñado para estudiantes que se preparan para el examen TEF Canada. Impartimos la formación en el centro de examen oficial, permitiéndote prepararte en el entorno más familiar.",
+          "El curso cubre las cuatro componentes del examen — comprensión oral, comprensión escrita, expresión oral y expresión escrita — impartido por profesionales que conocen los requisitos internos del examen."
+        ],
+        "ja": [
+          "TEF Canada試験の準備をする学生のために特別に設計されたコースです。公式試験センター内でトレーニングを行い、最も馴染みのある環境で準備できます。",
+          "コースは4つの試験科目すべて — リスニング、リーディング、スピーキング、ライティング — をカバーし、試験の内部要件を知るプロの講師が指導します。"
+        ],
+        "ko": [
+          "TEF Canada 시험을 준비하는 학생을 위해 특별히 설계된 코스입니다. 공식 시험 센터 내에서 훈련을 진행하여 가장 익숙한 환경에서 준비할 수 있습니다.",
+          "코스는 4개 시험 과목 모두 — 듣기, 읽기, 말하기, 쓰기 — 를 다루며, 시험의 내부 요구사항을 아는 전문 강사가 지도합니다."
+        ]
+      },
+      "whatYouWillLearn": {
+        "en": [
+          "Understand the scoring system and CLB band levels for each TEF component",
+          "Apply time-management strategies for written comprehension and expression tasks",
+          "Perform confidently in the oral expression component with structured response techniques",
+          "Practise with authentic TEF Canada-style exercises and materials",
+          "Identify and correct your most common error types under exam conditions",
+          "Maximize your CLB score for Express Entry and Provincial Nominee Programs"
+        ],
+        "zh-CN": [
+          "掌握 TEF Canada 四个分项的考试格式和评分标准",
+          "针对听力理解（CO）进行专项训练",
+          "针对阅读理解（CE）进行专项训练",
+          "掌握口语表达（EO）的应试技巧和策略",
+          "提高书面表达（EE）的结构和准确性",
+          "通过模拟考试熟悉真实考试流程"
+        ],
+        "zh-TW": [
+          "掌握 TEF Canada 四個分項的考試格式和評分標準",
+          "針對聽力理解（CO）進行專項訓練",
+          "針對閱讀理解（CE）進行專項訓練",
+          "掌握口語表達（EO）的應試技巧和策略",
+          "提高書面表達（EE）的結構和準確性",
+          "透過模擬考試熟悉真實考試流程"
+        ],
+        "fr": [
+          "Maîtriser le format et les critères de notation des 4 composantes du TEF Canada",
+          "S'entraîner spécifiquement à la compréhension orale (CO)",
+          "S'entraîner spécifiquement à la compréhension écrite (CE)",
+          "Maîtriser les techniques et stratégies pour l'expression orale (EO)",
+          "Améliorer la structure et la précision de l'expression écrite (EE)",
+          "Se familiariser avec le déroulement réel de l'examen grâce à des simulations"
+        ],
+        "es": [
+          "Dominar el formato y criterios de calificación de las 4 componentes del TEF Canada",
+          "Entrenamiento específico en comprensión oral (CO)",
+          "Entrenamiento específico en comprensión escrita (CE)",
+          "Dominar técnicas y estrategias para expresión oral (EO)",
+          "Mejorar la estructura y precisión de la expresión escrita (EE)",
+          "Familiarizarse con el proceso real del examen mediante simulaciones"
+        ],
+        "ja": [
+          "TEF Canadaの4科目の試験形式と採点基準をマスターする",
+          "リスニング（CO）の専門トレーニング",
+          "リーディング（CE）の専門トレーニング",
+          "スピーキング（EO）の試験テクニックと戦略をマスターする",
+          "ライティング（EE）の構造と正確性を向上させる",
+          "模擬試験で実際の試験プロセスに慣れる"
+        ],
+        "ko": [
+          "TEF Canada 4과목의 시험 형식과 채점 기준 마스터하기",
+          "듣기(CO) 전문 훈련",
+          "읽기(CE) 전문 훈련",
+          "말하기(EO) 시험 기법과 전략 마스터하기",
+          "쓰기(EE)의 구조와 정확성 향상하기",
+          "모의시험으로 실제 시험 과정에 익숙해지기"
+        ]
+      },
+      "curriculum": [
+        {
+          "title": {
+            "en": "Oral Comprehension (CO)",
+            "zh-CN": "听力理解（CO）强化",
+            "zh-TW": "聽力理解（CO）強化",
+            "fr": "Compréhension orale (CO) intensive",
+            "es": "Comprensión oral (CO) intensiva",
+            "ja": "リスニング（CO）集中",
+            "ko": "듣기(CO) 집중"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Test format, scoring, and CLB band levels",
+                "zh-CN": "TEF 听力题型分析",
+                "zh-TW": "TEF 聽力題型分析",
+                "fr": "Analyse des types de questions CO du TEF",
+                "es": "Análisis de tipos de preguntas CO del TEF",
+                "ja": "TEFリスニング問題タイプの分析",
+                "ko": "TEF 듣기 문제 유형 분석"
+              },
+              "preview": true
+            },
+            {
+              "title": {
+                "en": "Listening strategies for multiple-choice and gap-fill tasks",
+                "zh-CN": "听力策略和笔记技巧",
+                "zh-TW": "聽力策略和筆記技巧",
+                "fr": "Stratégies d'écoute et techniques de prise de notes",
+                "es": "Estrategias de escucha y técnicas de toma de notas",
+                "ja": "リスニング戦略とノートテイキング技術",
+                "ko": "듣기 전략과 노트 테이킹 기법"
+              }
+            },
+            {
+              "title": {
+                "en": "Timed practice with authentic TEF-style audio",
+                "zh-CN": "模拟听力练习",
+                "zh-TW": "模擬聽力練習",
+                "fr": "Exercices de compréhension orale simulés",
+                "es": "Ejercicios de comprensión oral simulados",
+                "ja": "模擬リスニング練習",
+                "ko": "모의 듣기 연습"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Written Comprehension (CE)",
+            "zh-CN": "阅读理解（CE）强化",
+            "zh-TW": "閱讀理解（CE）強化",
+            "fr": "Compréhension écrite (CE) intensive",
+            "es": "Comprensión escrita (CE) intensiva",
+            "ja": "リーディング（CE）集中",
+            "ko": "읽기(CE) 집중"
+          },
+          "sessions": 3,
+          "duration": "6 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Text types and question formats in the CE section",
+                "zh-CN": "TEF 阅读题型分析",
+                "zh-TW": "TEF 閱讀題型分析",
+                "fr": "Analyse des types de questions CE du TEF",
+                "es": "Análisis de tipos de preguntas CE del TEF",
+                "ja": "TEFリーディング問題タイプの分析",
+                "ko": "TEF 읽기 문제 유형 분석"
+              }
+            },
+            {
+              "title": {
+                "en": "Reading strategies: skimming, scanning, and inference",
+                "zh-CN": "快速阅读和信息定位",
+                "zh-TW": "快速閱讀和資訊定位",
+                "fr": "Lecture rapide et repérage d'informations",
+                "es": "Lectura rápida y localización de información",
+                "ja": "速読と情報の特定",
+                "ko": "속독과 정보 찾기"
+              }
+            },
+            {
+              "title": {
+                "en": "Timed practice with score analysis and feedback",
+                "zh-CN": "推理和词汇推断",
+                "zh-TW": "推理和詞彙推斷",
+                "fr": "Inférence et déduction de vocabulaire",
+                "es": "Inferencia y deducción de vocabulario",
+                "ja": "推論と語彙の推測",
+                "ko": "추론과 어휘 추측"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Written Expression (EE)",
+            "zh-CN": "口语表达（EO）强化",
+            "zh-TW": "口語表達（EO）強化",
+            "fr": "Expression orale (EO) intensive",
+            "es": "Expresión oral (EO) intensiva",
+            "ja": "スピーキング（EO）集中",
+            "ko": "말하기(EO) 집중"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Task 1: short message or formal letter",
+                "zh-CN": "TEF 口语考试流程和评分标准",
+                "zh-TW": "TEF 口語考試流程和評分標準",
+                "fr": "Déroulement et critères de notation de l'oral du TEF",
+                "es": "Proceso y criterios de calificación del oral del TEF",
+                "ja": "TEF口頭試験のプロセスと採点基準",
+                "ko": "TEF 구술 시험 과정과 채점 기준"
+              }
+            },
+            {
+              "title": {
+                "en": "Task 2: extended essay — structure and argumentation",
+                "zh-CN": "话题展开和论证结构",
+                "zh-TW": "話題展開和論證結構",
+                "fr": "Développement du sujet et structure argumentative",
+                "es": "Desarrollo del tema y estructura argumentativa",
+                "ja": "トピック展開と論証構造",
+                "ko": "주제 전개와 논증 구조"
+              }
+            },
+            {
+              "title": {
+                "en": "Common errors and how to avoid them under exam conditions",
+                "zh-CN": "与考官模拟对话练习",
+                "zh-TW": "與考官模擬對話練習",
+                "fr": "Pratique de conversation simulée avec un examinateur",
+                "es": "Práctica de conversación simulada con examinador",
+                "ja": "試験官との模擬会話練習",
+                "ko": "시험관과의 모의 대화 연습"
+              }
+            },
+            {
+              "title": {
+                "en": "Marked practice with detailed examiner-level feedback",
+                "zh-CN": "发音和流利度提升",
+                "zh-TW": "發音和流利度提升",
+                "fr": "Amélioration de la prononciation et de la fluidité",
+                "es": "Mejora de pronunciación y fluidez",
+                "ja": "発音と流暢さの向上",
+                "ko": "발음과 유창성 향상"
+              }
+            }
+          ]
+        },
+        {
+          "title": {
+            "en": "Oral Expression (EO)",
+            "zh-CN": "书面表达（EE）强化",
+            "zh-TW": "書面表達（EE）強化",
+            "fr": "Expression écrite (EE) intensive",
+            "es": "Expresión escrita (EE) intensiva",
+            "ja": "ライティング（EE）集中",
+            "ko": "쓰기(EE) 집중"
+          },
+          "sessions": 4,
+          "duration": "8 hrs",
+          "lessons": [
+            {
+              "title": {
+                "en": "Task format: monologue and interaction simulation",
+                "zh-CN": "TEF 写作题型和评分标准",
+                "zh-TW": "TEF 寫作題型和評分標準",
+                "fr": "Types de sujets et critères de notation de l'écrit du TEF",
+                "es": "Tipos de temas y criterios de calificación del escrito del TEF",
+                "ja": "TEFライティングの題材タイプと採点基準",
+                "ko": "TEF 작문 주제 유형과 채점 기준"
+              }
+            },
+            {
+              "title": {
+                "en": "Scoring criteria: fluency, accuracy, range, and coherence",
+                "zh-CN": "文章结构和论证逻辑",
+                "zh-TW": "文章結構和論證邏輯",
+                "fr": "Structure du texte et logique argumentative",
+                "es": "Estructura del texto y lógica argumentativa",
+                "ja": "テキスト構造と論証ロジック",
+                "ko": "텍스트 구조와 논증 논리"
+              }
+            },
+            {
+              "title": {
+                "en": "Structured practice with examiner-level feedback",
+                "zh-CN": "语法准确性和词汇丰富度",
+                "zh-TW": "語法準確性和詞彙豐富度",
+                "fr": "Précision grammaticale et richesse du vocabulaire",
+                "es": "Precisión gramatical y riqueza de vocabulario",
+                "ja": "文法の正確性と語彙の豊かさ",
+                "ko": "문법 정확성과 어휘 풍부함"
+              }
+            },
+            {
+              "title": {
+                "en": "Full mock exam and final strategy review",
+                "zh-CN": "限时写作模拟和反馈",
+                "zh-TW": "限時寫作模擬和反饋",
+                "fr": "Simulations d'écriture chronométrées et retour d'information",
+                "es": "Simulaciones de escritura cronometradas y retroalimentación",
+                "ja": "時間制限付きライティング模擬とフィードバック",
+                "ko": "시간 제한 작문 모의와 피드백"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+<div #pageContent>
+
+    <div class="rts-bread-crumbarea-1 rts-section-gap" style="background:#1B3B8F;position:relative;overflow:hidden">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <div class="breadcrumb-main-wrapper">
+                        <h1 class="title">{{ 'coursesPage.breadcrumbTitle' | translate }}</h1>
+                        <div class="pagination-wrapper">
+                            <a routerLink="/">{{ 'nav.home' | translate }}</a>
+                            <i class="fa-regular fa-chevron-right"></i>
+                            <a class="active" routerLink="/courses">{{ 'coursesPage.breadcrumbTitle' | translate }}</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 d-none d-lg-flex justify-content-end">
+                    <img src="Logo.png" alt="Wales College" style="height:140px;width:auto">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="rts-course-default-area rts-section-gap">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-3">
+                    <div class="rts-course-filter-area">
+                        <div class="single-filter-left-wrapper">
+                            <h6 class="title">{{ 'coursesPage.cefrLevel' | translate }}</h6>
+                            <div class="checkbox-filter filter-body">
+                                <div class="checkbox-wrapper">
+                                    <div class="single-checkbox-filter">
+                                        <div class="check-box">
+                                            <input type="radio" id="level-all" name="level" [checked]="selectedLevel==='all'" (change)="filterLevel('all')">
+                                            <label for="level-all">{{ 'coursesPage.allLevels' | translate }}</label>
+                                        </div>
+                                        <span class="number">({{courses.length}})</span>
+                                    </div>
+                                    @for (group of levelGroups; track group.id) {
+                                        <div class="single-checkbox-filter">
+                                            <div class="check-box">
+                                                <input type="radio" [id]="'level-'+group.id" name="level" [checked]="selectedLevel===group.id" (change)="filterLevel(group.id)">
+                                                <label [for]="'level-'+group.id">{{ group.labelKey | translate }}</label>
+                                            </div>
+                                            <span class="number">({{countForLevel(group.id)}})</span>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                        <div class="single-filter-left-wrapper">
+                            <h6 class="title">{{ 'coursesPage.tefSideTitle' | translate }}</h6>
+                            <div class="filter-body" style="padding:16px 0 0">
+                                <p style="font-size:.88rem;line-height:1.6;color:#555">{{ 'coursesPage.tefSideDesc1' | translate }}</p>
+                                <p style="font-size:.88rem;margin-top:10px;line-height:1.6;color:#555">{{ 'coursesPage.tefSideDesc2' | translate }}</p>
+                                <a routerLink="/contact" class="rts-btn btn-border mt--20" style="font-size:.85rem;padding:10px 16px">{{ 'coursesPage.tefSideBtn' | translate }}</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-lg-9">
+                    <div class="filter-small-top-full">
+                        <div class="left-filter">
+                            <span>{{ 'coursesPage.showing' | translate }} <strong>{{filteredCourses.length}}</strong> {{ 'coursesPage.of' | translate }} <strong>{{courses.length}}</strong> {{ 'coursesPage.coursesLabel' | translate }}</span>
+                        </div>
+                        <div class="right-filter">
+                            <ul class="nav nav-tabs" id="myTab" role="tablist">
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" [class.active]="activeTab==='home'" type="button" (click)="activeTab='home'">
+                                        <i class="fa-light fa-grid-2"></i>
+                                        <span>{{ 'coursesPage.grid' | translate }}</span>
+                                    </button>
+                                </li>
+                                <li class="nav-item" role="presentation">
+                                    <button class="nav-link" [class.active]="activeTab==='profile'" type="button" (click)="activeTab='profile'">
+                                        <i class="fa-light fa-list"></i>
+                                        <span>{{ 'coursesPage.list' | translate }}</span>
+                                    </button>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" id="myTabContent">
+                        <div class="tab-pane fade" [class.show]="activeTab==='home'" [class.active]="activeTab==='home'" id="home" role="tabpanel">
+                            <div class="row g-5 mt--10">
+                                @for (course of filteredCourses; track course.id) {
+                                    <div class="col-lg-4 col-md-6 col-sm-12 col-12">
+                                        <div class="rts-single-course">
+                                            <a [routerLink]="['/courses', course.id]" class="thumbnail">
+                                                <img [src]="course.image" [alt]="course.name[lang] || course.name.en" style="object-fit:contain;background:#f5f5f0;padding:28px">
+                                            </a>
+                                            <div class="tags-area-wrapper">
+                                                <div class="single-tag" [ngClass]="cefrClass(course.cefr)"><span>{{course.cefr}}</span></div>
+                                                @if (course.badge === 'citizenship-ready') {
+                                                    <div class="single-tag"><span>{{ 'courses.badgeCitizenshipReady' | translate }}</span></div>
+                                                }
+                                                @if (course.badge === 'immigration-ready') {
+                                                    <div class="single-tag"><span>{{ 'courses.badgeImmigrationReady' | translate }}</span></div>
+                                                }
+                                                @if (course.badge === 'official-centre') {
+                                                    <div class="single-tag"><span>{{ 'courses.badgeOfficialCentre' | translate }}</span></div>
+                                                }
+                                            </div>
+                                            <div class="lesson-studente">
+                                                <div class="lesson">
+                                                    <i class="fa-light fa-clock"></i>
+                                                    <span>{{course.hours}} hrs</span>
+                                                </div>
+                                                <div class="lesson">
+                                                    <i class="fa-light fa-user-group"></i>
+                                                    <span>Max {{course.maxStudents}}</span>
+                                                </div>
+                                            </div>
+                                            <a [routerLink]="['/courses', course.id]">
+                                                <h5 class="title">{{course.name[lang] || course.name.en}}</h5>
+                                            </a>
+                                            <p class="teacher">{{course.tagline[lang] || course.tagline.en}}</p>
+                                            <div class="rating-and-price">
+                                                <div class="rating-area">
+                                                    <span style="font-size:.78rem;background:#eee;padding:3px 8px;border-radius:4px;font-weight:600">{{course.levelRange}}</span>
+                                                </div>
+                                                <div class="price-area">
+                                                    <div class="price">${{course.price}} CAD</div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                }
+                            </div>
+                        </div>
+
+                        <div class="tab-pane fade" [class.show]="activeTab==='profile'" [class.active]="activeTab==='profile'" id="profile" role="tabpanel">
+                            <div class="row g-5 mt--30">
+                                <div class="col-lg-12">
+                                    @for (course of filteredCourses; track course.id) {
+                                        <div class="rts-single-course course-list">
+                                            <a [routerLink]="['/courses', course.id]" class="thumbnail">
+                                                <img [src]="course.image" [alt]="course.name[lang] || course.name.en" style="object-fit:contain;background:#f5f5f0;padding:20px">
+                                            </a>
+                                            <div class="information-inner">
+                                                <div class="tags-area-wrapper">
+                                                    <div class="single-tag" [ngClass]="cefrClass(course.cefr)"><span>{{course.cefr}}</span></div>
+                                                    @if (course.badge === 'citizenship-ready') {
+                                                        <div class="single-tag"><span>{{ 'courses.badgeCitizenshipReady' | translate }}</span></div>
+                                                    }
+                                                    @if (course.badge === 'immigration-ready') {
+                                                        <div class="single-tag"><span>{{ 'courses.badgeImmigrationReady' | translate }}</span></div>
+                                                    }
+                                                    @if (course.badge === 'official-centre') {
+                                                        <div class="single-tag"><span>{{ 'courses.badgeOfficialCentre' | translate }}</span></div>
+                                                    }
+                                                </div>
+                                                <div class="lesson-studente">
+                                                    <div class="lesson">
+                                                        <i class="fa-light fa-clock"></i>
+                                                        <span>{{course.hours}} hrs</span>
+                                                    </div>
+                                                    <div class="lesson">
+                                                        <i class="fa-light fa-user-group"></i>
+                                                        <span>Max {{course.maxStudents}}</span>
+                                                    </div>
+                                                </div>
+                                                <a [routerLink]="['/courses', course.id]">
+                                                    <h5 class="title">{{course.name[lang] || course.name.en}}</h5>
+                                                </a>
+                                                <p class="disc">{{course.tagline[lang] || course.tagline.en}}</p>
+                                                <p class="teacher">{{course.levelRange}}</p>
+                                                <div class="rating-and-price">
+                                                    <div class="rating-area">
+                                                        <span style="font-size:.78rem;background:#eee;padding:3px 8px;border-radius:4px;font-weight:600">{{course.subject}}</span>
+                                                    </div>
+                                                    <div class="price-area">
+                                                        <div class="price">${{course.price}} CAD</div>
+                                                    </div>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    }
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</div>

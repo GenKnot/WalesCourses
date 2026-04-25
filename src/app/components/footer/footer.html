@@ -1,0 +1,84 @@
+<div class="footer-callto-action-area bg-light-1">
+  <div class="container">
+    <div class="row">
+      <div class="col-lg-12">
+        <div class="call-to-sction bg_image shape-move">
+          <h2 class="title" [innerHTML]="'cta.title' | translate"></h2>
+          <a routerLink="/courses" class="rts-btn btn-primary-white with-arrow">{{ 'cta.btn' | translate }} <i class="fa-regular fa-arrow-right"></i></a>
+          <div class="cta-image">
+            <img src="images/cta/women.png" alt="">
+          </div>
+          <div class="shape-image">
+            <div class="shape one"><img src="images/cta/03.svg" alt=""></div>
+            <div class="shape two"><img src="images/cta/04.svg" alt=""></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" style="border-top:1px solid #dde3f0;margin-top:0">
+    <div class="row ptb--60">
+      <div class="col-lg-12">
+        <div class="footer-one-main-wrapper">
+          <div class="footer-singl-wized left-logo">
+            <div class="head">
+              <a routerLink="/"><img src="Logo.png" alt="Wales College" style="height:48px;width:auto"></a>
+            </div>
+            <div class="body">
+              <p class="dsic">{{ 'footer.tagline' | translate }}</p>
+              <ul class="wrapper-list">
+                <li><i class="fa-regular fa-location-dot"></i>56 Redlea Ave, Scarborough, ON M1V 4S3</li>
+                <li><i class="fa-regular fa-phone"></i><a href="tel:+14372976600">437-297-6600</a></li>
+                <li><i class="fa-regular fa-envelope"></i><a href="mailto:tef@walescollege.ca">tef@walescollege.ca</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-singl-wized">
+            <div class="head"><h6 class="title">{{ 'footer.quickLinks' | translate }}</h6></div>
+            <div class="body">
+              <ul class="menu">
+                <li><a routerLink="/">{{ 'footer.home' | translate }}</a></li>
+                <li><a routerLink="/about">{{ 'footer.about' | translate }}</a></li>
+                <li><a routerLink="/courses">{{ 'footer.courses' | translate }}</a></li>
+                <li><a routerLink="/contact">{{ 'footer.contact' | translate }}</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-singl-wized">
+            <div class="head"><h6 class="title">{{ 'footer.tefTitle' | translate }}</h6></div>
+            <div class="body">
+              <ul class="menu">
+                <li><a routerLink="/courses">{{ 'footer.tefCourses' | translate }}</a></li>
+                <li><a href="https://french.walescollege.ca/" target="_blank" rel="noopener">{{ 'footer.tefBook' | translate }}</a></li>
+                <li><a routerLink="/contact">{{ 'footer.tefContact' | translate }}</a></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="footer-singl-wized input-area">
+            <div class="head"><h6 class="title">{{ 'footer.touchTitle' | translate }}</h6></div>
+            <div class="body">
+              <p class="disc">{{ 'footer.touchDesc' | translate }}</p>
+              <a routerLink="/contact" class="rts-btn btn-primary" style="margin-top:12px">{{ 'footer.touchBtn' | translate }}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="copyright-area-one-border">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="copyright-area-one">
+            <p>{{ 'footer.copyrightPrefix' | translate }} {{ year }} {{ 'footer.copyrightSuffix' | translate }}</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
